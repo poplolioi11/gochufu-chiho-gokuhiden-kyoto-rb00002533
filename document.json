@@ -1,0 +1,5867 @@
+{
+  "schema": "antique-adjudicated-transcription/1",
+  "title": "五中風治法極秘傳(京都大學 RB00002533,1819 年寫本)轉錄 / Gochūfū chihō gokuhiden [Japanese Manuscript on Stroke and Its Treatment]: Transcription",
+  "version": "0.3.0",
+  "offset_basis": "unicode-codepoint-0-half-open",
+  "catalogue": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002533",
+  "manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002533/manifest.json",
+  "concept_doi": "10.5281/zenodo.24774085",
+  "previous_version_doi": "10.5281/zenodo.24774086",
+  "pages": [
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p1",
+      "image_sha256": "cfe10f9bd013a99747a9b7d548a7e2d3c6bfb2694e62183771bdc3d67a66d91c",
+      "label": "館方影像 1",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p001-c001",
+          "text": "五中風治法極秘傳",
+          "bbox": [
+            691,
+            153,
+            829,
+            845
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "wrapper-title",
+          "bbox": [
+            690,
+            153,
+            829,
+            845
+          ]
+        },
+        {
+          "kind": "partial-holding-label",
+          "bbox": [
+            1336,
+            995,
+            1381,
+            1130
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00001_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p2",
+      "image_sha256": "f9109b2eefe3c58811eadaa11a651cb4f63bafbaf80083f8fba9f43c617df436",
+      "label": "館方影像 2",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p002-c001",
+          "text": "五中風治法極秘傳",
+          "bbox": [
+            912,
+            161,
+            942,
+            491
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p002-c002",
+          "text": "一冊",
+          "bbox": [
+            914,
+            758,
+            940,
+            813
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p002-c003",
+          "text": "□",
+          "bbox": [
+            875,
+            988,
+            963,
+            1126
+          ],
+          "layer": "modern-mark",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [],
+              "reason": "原像筆畫不足定字。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": false
+        },
+        {
+          "id": "p002-c004",
+          "text": "五中風治法極秘傳",
+          "bbox": [
+            229,
+            140,
+            375,
+            837
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "spine-title",
+          "bbox": [
+            913,
+            145,
+            944,
+            492
+          ]
+        },
+        {
+          "kind": "volume-label",
+          "bbox": [
+            912,
+            751,
+            942,
+            819
+          ]
+        },
+        {
+          "kind": "repeated-wrapper-title",
+          "bbox": [
+            229,
+            140,
+            375,
+            837
+          ]
+        },
+        {
+          "kind": "holding-label",
+          "bbox": [
+            875,
+            988,
+            963,
+            1126
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00002_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p3",
+      "image_sha256": "8f93101429376df503477a8bf85710dd70f176846dd372b83de03364d341d2df",
+      "label": "館方影像 3",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p003-c001",
+          "text": "五中風治法極秘傳完",
+          "bbox": [
+            907,
+            312,
+            1008,
+            1064
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p003-c002",
+          "text": "富士川本 コ 62",
+          "bbox": [
+            1127,
+            204,
+            1175,
+            280
+          ],
+          "layer": "modern-mark",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "manuscript-title",
+          "bbox": [
+            903,
+            302,
+            1007,
+            925
+          ]
+        },
+        {
+          "kind": "lower-cover-note",
+          "bbox": [
+            937,
+            1008,
+            990,
+            1067
+          ]
+        },
+        {
+          "kind": "holding-label",
+          "bbox": [
+            1116,
+            191,
+            1188,
+            295
+          ]
+        },
+        {
+          "kind": "unresolved-ink-point",
+          "bbox": [
+            967,
+            369,
+            980,
+            384
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00003_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p4",
+      "image_sha256": "d7c14b4fcfd159f093d045f801913c1c0ff06cb260486ed0e9deb3e6567847d9",
+      "label": "館方影像 4",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p004-c001",
+          "text": "夫三仙術道分身和合之妙藥カイ仙人分身之",
+          "bbox": [
+            880,
+            370,
+            944,
+            1140
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 11,
+              "length": 1,
+              "candidates": [
+                "茅",
+                "茱"
+              ],
+              "reason": "草頭下的曲筆與第五幅題字末「藥」同可互證，中腹筆畫仍不清。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p004-c003",
+          "text": "中風蝦蟇仙人隣用仙人以於術道萬物一體之法",
+          "bbox": [
+            822,
+            364,
+            886,
+            1149
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p004-c004",
+          "text": "茅調息ヲ分身之治也其後嫡々相繼而諸葛孔",
+          "bbox": [
+            766,
+            365,
+            834,
+            1153
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "茱"
+              ],
+              "reason": "下半細筆交疊，與第一欄「妙」下字形相近。"
+            },
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "々"
+              ],
+              "reason": "單字位置可辨，起筆短橫與曲折部分相連。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p004-c005",
+          "text": "明至而后猶相續而日本俊乘坊重源僧入唐之",
+          "bbox": [
+            720,
+            364,
+            780,
+            1148
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 11,
+              "length": 1,
+              "candidates": [
+                "乗"
+              ],
+              "reason": "中段橫豎交疊，草寫難分兩形。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p004-c006",
+          "text": "時傳授歸朝爾來經々相傳而甲斐信玄公之軍",
+          "bbox": [
+            662,
+            360,
+            714,
+            1150
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 7,
+              "length": 1,
+              "candidates": [
+                "繼",
+                "縺"
+              ],
+              "reason": "左旁糸形較清，右半細筆黏連。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p004-c007",
+          "text": "臣山本勘助同名帶刀子山本氏修理太夫至大夫",
+          "bbox": [
+            611,
+            365,
+            666,
+            1145
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p004-c008",
+          "text": "信州之伊那々山居時貧賤夫親之中風深歎常",
+          "bbox": [
+            548,
+            355,
+            613,
+            1144
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p004-c009",
+          "text": "孝順雖不怠不能治病大夫是憐此方術傳授",
+          "bbox": [
+            496,
+            355,
+            553,
+            1147
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "急"
+              ],
+              "reason": "下部心形較清楚，上部短折與口形收得緊。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p004-c011",
+          "text": "此者難有念住而急親之中風治得歡喜不斜",
+          "bbox": [
+            441,
+            355,
+            502,
+            1133
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p004-c012",
+          "text": "其後一生間他不傳右賤夫之主人小出氏某傳今",
+          "bbox": [
+            382,
+            353,
+            447,
+            1139
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p004-c013",
+          "text": "富士川游寄贈",
+          "bbox": [
+            935,
+            868,
+            992,
+            1074
+          ],
+          "layer": "modern-mark",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p004-c014",
+          "text": "京都帝國大學圖書之印",
+          "bbox": [
+            753,
+            149,
+            959,
+            355
+          ],
+          "layer": "modern-mark",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p004-c015",
+          "text": "184697　大正 7.3.31",
+          "bbox": [
+            411,
+            159,
+            635,
+            317
+          ],
+          "layer": "modern-mark",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "blank-facing-leaf-with-wear",
+          "bbox": [
+            1000,
+            117,
+            1644,
+            1213
+          ]
+        },
+        {
+          "kind": "accession-stamp",
+          "bbox": [
+            416,
+            158,
+            633,
+            317
+          ]
+        },
+        {
+          "kind": "square-seal",
+          "bbox": [
+            745,
+            144,
+            963,
+            353
+          ]
+        },
+        {
+          "kind": "gift-stamp",
+          "bbox": [
+            932,
+            864,
+            991,
+            1075
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00004_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p5",
+      "image_sha256": "e345a9b953357796aceafe44d55aa38d58abd107ec446da1279bf7aea17d92b0",
+      "label": "館方影像 5",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p005-c001",
+          "text": "我九代相傳他見堅停止",
+          "bbox": [
+            1540,
+            351,
+            1601,
+            801
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c002",
+          "text": "于時正德二壬辰夏吉旦",
+          "bbox": [
+            1480,
+            419,
+            1541,
+            803
+          ],
+          "layer": "paratext",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "徳"
+              ],
+              "reason": "右半上部與心底之間的短橫和鄰筆相接，字形界線不清。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c003",
+          "text": "信州愚元記",
+          "bbox": [
+            1435,
+            696,
+            1492,
+            969
+          ],
+          "layer": "paratext",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c004",
+          "text": "五中風術道分身妙藥",
+          "bbox": [
+            1370,
+            474,
+            1440,
+            929
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c005",
+          "text": "大凡三國共中凡五之品有所謂氣中類中風中媱",
+          "bbox": [
+            1308,
+            352,
+            1383,
+            1150
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 19,
+              "length": 1,
+              "candidates": [
+                "婬"
+              ],
+              "reason": "左側女旁可辨，右側下部細筆相疊。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c006",
+          "text": "中酒中是也",
+          "bbox": [
+            1264,
+            351,
+            1317,
+            565
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c007",
+          "text": "第一氣中者四性依而常住世間之上或君父勤仕",
+          "bbox": [
+            1202,
+            350,
+            1268,
+            1145
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c008",
+          "text": "其外人々世事之勤或學文等氣欝起而中成",
+          "bbox": [
+            1150,
+            350,
+            1213,
+            1147
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "鬱",
+                "嵩"
+              ],
+              "reason": "上部密集相接，下部短筆仍可見，起收筆難以逐筆分開。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c009",
+          "text": "也是見分秘傳者背之大推之下少黑マタラニ",
+          "bbox": [
+            1094,
+            352,
+            1158,
+            1136
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "祕"
+              ],
+              "reason": "左旁縮寫，短筆與豎筆相接。"
+            },
+            {
+              "offset": 16,
+              "length": 1,
+              "candidates": [
+                "ダ"
+              ],
+              "reason": "字側淡痕過淺，未能確認為濁點。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c010",
+          "text": "紋有也",
+          "bbox": [
+            1040,
+            351,
+            1102,
+            507
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c011",
+          "text": "第二類中者世上事類々セス心欝然物毎氣遣",
+          "bbox": [
+            880,
+            347,
+            940,
+            1123
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 11,
+              "length": 1,
+              "candidates": [
+                "ズ"
+              ],
+              "reason": "假名右旁的小痕未能確認為兩筆濁點。"
+            },
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "鬱",
+                "嵩"
+              ],
+              "reason": "下部有密集筆畫，上部與中段接筆不易拆分。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c012",
+          "text": "二",
+          "bbox": [
+            910,
+            1115,
+            932,
+            1136
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "ニ"
+              ],
+              "reason": "兩道短橫可見，返點與片假名的字形在此相近。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p005-c013",
+          "text": "我々結故中成是見分者背之三骨黑見也",
+          "bbox": [
+            822,
+            350,
+            887,
+            1077
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "膏"
+              ],
+              "reason": "上部有框，框內短筆相連，下部有月形。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c014",
+          "text": "第三風中者寒暑邪當時節不構媱酒者以",
+          "bbox": [
+            773,
+            350,
+            835,
+            1139
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "婬"
+              ],
+              "reason": "右旁下端筆畫連寫，細筆不易分開。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c015",
+          "text": "後者中成也是見分者背骨之四五之間白",
+          "bbox": [
+            717,
+            354,
+            776,
+            1134
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "胃"
+              ],
+              "reason": "上框近方形，內筆與外框相接。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c016",
+          "text": "者赤者見也",
+          "bbox": [
+            660,
+            350,
+            722,
+            598
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c017",
+          "text": "第四媱中者老若不依度々好色ホコリ達者",
+          "bbox": [
+            603,
+            347,
+            671,
+            1136
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "婬"
+              ],
+              "reason": "女旁清楚，右下轉折細而相連。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c018",
+          "text": "任非時媱行時年相積中成是見分者背之",
+          "bbox": [
+            545,
+            348,
+            608,
+            1139
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "婬"
+              ],
+              "reason": "女旁可分，右部下端與上筆黏連。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c019",
+          "text": "七八之間黑黄見也",
+          "bbox": [
+            498,
+            351,
+            557,
+            722
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c020",
+          "text": "第五酒中者不時酒媱酔粧大酒泥好酒惡酒",
+          "bbox": [
+            441,
+            346,
+            500,
+            1144
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 8,
+              "length": 1,
+              "candidates": [
+                "婬",
+                "好"
+              ],
+              "reason": "女旁尚見，右側細筆與粗曲痕相疊。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p005-c021",
+          "text": "限平生飽酒者年々相積中成是見分者背",
+          "bbox": [
+            385,
+            347,
+            443,
+            1141
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "closing-inscription",
+          "bboxes": [
+            [
+              1546,
+              344,
+              1607,
+              807
+            ],
+            [
+              1486,
+              411,
+              1539,
+              798
+            ],
+            [
+              1427,
+              703,
+              1485,
+              969
+            ]
+          ]
+        },
+        {
+          "kind": "inner-heading",
+          "bbox": [
+            1369,
+            484,
+            1436,
+            907
+          ]
+        },
+        {
+          "kind": "stamp-show-through",
+          "bbox": [
+            1320,
+            150,
+            1598,
+            318
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00005_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p6",
+      "image_sha256": "e7f9594f491359334b6516c8ec04cf21c4c3cc7a25ed7b1332c69fe78f4ac735",
+      "label": "館方影像 6",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p006-c001",
+          "text": "之九推紫色紋出也",
+          "bbox": [
+            1520,
+            344,
+            1581,
+            686
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "椎"
+              ],
+              "reason": "左旁與豎畫相接，形較近手旁，木旁未能完全排除。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c002",
+          "text": "右五種之品々見分時求得知時者亦見分之",
+          "bbox": [
+            1462,
+            350,
+            1528,
+            1131
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c003",
+          "text": "□藥左記",
+          "bbox": [
+            1432,
+            352,
+            1468,
+            536
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [],
+              "reason": "原像筆畫不足定字。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c004",
+          "text": "〔略錄〕",
+          "bbox": [
+            1296,
+            352,
+            1432,
+            1165
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "source segment",
+              "cause": "restricted",
+              "reason": "略錄範圍見館方原圖。",
+              "bbox": [
+                1296,
+                352,
+                1432,
+                1165
+              ]
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c005",
+          "text": "塗者其品々顯也祕傳",
+          "bbox": [
+            1264,
+            352,
+            1296,
+            734
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c006",
+          "text": "蓋三國他方界迄四百四病長々中風半身腦",
+          "bbox": [
+            1187,
+            354,
+            1252,
+            1152
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c007",
+          "text": "分身スル事大事之上之大事也物化之上物化也",
+          "bbox": [
+            1127,
+            351,
+            1192,
+            1173
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c008",
+          "text": "已已計處不有醫術驗道手拱一方死々々ニテ",
+          "bbox": [
+            1076,
+            355,
+            1137,
+            1160
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 2,
+              "candidates": [
+                "己已",
+                "己己"
+              ],
+              "reason": "兩字內豎與上橫接合不清，開口高低難分。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c009",
+          "text": "空死待耳也又生居何益有然三仙午自分",
+          "bbox": [
+            1018,
+            352,
+            1080,
+            1150
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 14,
+              "length": 1,
+              "candidates": [
+                "牛"
+              ],
+              "reason": "第二橫上方可見出頭，短撇與長豎相交處不夠清楚。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c010",
+          "text": "ニハ",
+          "bbox": [
+            1051,
+            703,
+            1076,
+            726
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p006-c011",
+          "text": "ニハ",
+          "bbox": [
+            1059,
+            930,
+            1082,
+            953
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p006-c012",
+          "text": "別ヒノ想成三世無想之根本不思儀ヨリ此妙術",
+          "bbox": [
+            896,
+            349,
+            963,
+            1143
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "レ"
+              ],
+              "reason": "短起筆與下方轉折相連，首筆較淡。"
+            },
+            {
+              "offset": 14,
+              "length": 1,
+              "candidates": [
+                "議"
+              ],
+              "reason": "左旁窄而下行，較近人旁，點橫細節不清。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c013",
+          "text": "ヲ得天地一體萬物同根今日迄一子相傳也空",
+          "bbox": [
+            837,
+            351,
+            902,
+            1140
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c014",
+          "text": "風火水土之五行一々物々不足補見聞其々圓",
+          "bbox": [
+            780,
+            347,
+            843,
+            1136
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c015",
+          "text": "滿也實相也有希也何風限何之地ヲ殘五輪",
+          "bbox": [
+            724,
+            351,
+            790,
+            1136
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c016",
+          "text": "一如也三界一身也止々如是思量病者之門趣",
+          "bbox": [
+            677,
+            349,
+            736,
+            1105
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c017",
+          "text": "ヲ",
+          "bbox": [
+            704,
+            842,
+            722,
+            866
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "ク"
+              ],
+              "reason": "上方短橫貼近「量」的末橫，獨立筆數難分。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p006-c018",
+          "text": "ク",
+          "bbox": [
+            711,
+            1088,
+            730,
+            1116
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "リ"
+              ],
+              "reason": "起筆近直，右筆彎勢可見，兩筆銜接處較淡。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p006-c019",
+          "text": "已病者之室時先",
+          "bbox": [
+            624,
+            348,
+            680,
+            670
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "己"
+              ],
+              "reason": "中豎是否越過上橫難以確定。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c020",
+          "text": "相ヲナシ一分カ仙一分リ仙ケン仙唱坐敷",
+          "bbox": [
+            551,
+            348,
+            625,
+            1139
+          ],
+          "layer": "body",
+          "marks": [
+            {
+              "kind": "ku-ten",
+              "after": 0,
+              "form": "○",
+              "display": "○",
+              "position": "正文原位，影格原圖 x551–625，y348–1139",
+              "certainty": "confirmed",
+              "bbox": null
+            }
+          ],
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [
+                "力"
+              ],
+              "reason": "兩筆近形。此字夾在「分」與「仙」之間，形 量較窄。"
+            },
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "ノ"
+              ],
+              "reason": "兩條下行細筆相近，左短筆末端較淡。"
+            },
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "ソ"
+              ],
+              "reason": "短起筆與後筆方向可見，起收角度不足以完全區分。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c021",
+          "text": "ニハ",
+          "bbox": [
+            554,
+            832,
+            610,
+            858
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p006-c022",
+          "text": "ニハ",
+          "bbox": [
+            554,
+            1008,
+            613,
+            1035
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p006-c023",
+          "text": "ニナヲリ目ヲ閉テ",
+          "bbox": [
+            511,
+            385,
+            561,
+            746
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "ラ"
+              ],
+              "reason": "「ナ」後的假名上部短畫近乎相接，斜筆收束可見。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c024",
+          "text": "身ハ社心ハ神ヨ其ノ體ニ出入息ハ外空内空",
+          "bbox": [
+            456,
+            343,
+            518,
+            1135
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "杜"
+              ],
+              "reason": "左旁緊接下字「心」的起筆，短畫形態尚可兩讀。"
+            },
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "躰"
+              ],
+              "reason": "裂痕穿過字身，下半部右旁的折筆難以連續追視。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p006-c025",
+          "text": "七度唱サテ病者之手ヲ取一心歸命ト三度",
+          "bbox": [
+            397,
+            344,
+            455,
+            1136
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "セ"
+              ],
+              "reason": "橫筆與右延的淡線相近，豎折下段可有兩讀。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "original-entry-circle",
+          "bbox": [
+            576,
+            350,
+            609,
+            383
+          ]
+        },
+        {
+          "kind": "offset-kana",
+          "bboxes": [
+            [
+              1044,
+              702,
+              1076,
+              728
+            ],
+            [
+              1046,
+              928,
+              1081,
+              955
+            ],
+            [
+              704,
+              842,
+              722,
+              866
+            ],
+            [
+              711,
+              1089,
+              731,
+              1119
+            ]
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00006_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p7",
+      "image_sha256": "88210274b7c3095b38748436b8fe38d8089ed945c8cb163508d525f7bb4422db",
+      "label": "館方影像 7",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p007-c001",
+          "text": "唱ヘ前ノ品々ヲ見分也",
+          "bbox": [
+            1552,
+            342,
+            1611,
+            781
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c002",
+          "text": "五中風見分圖",
+          "bbox": [
+            1495,
+            472,
+            1548,
+            771
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c003",
+          "text": "氣中",
+          "bbox": [
+            1459,
+            460,
+            1488,
+            521
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p007-c004",
+          "text": "黒マダラニ",
+          "bbox": [
+            1386,
+            461,
+            1425,
+            566
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "二"
+              ],
+              "reason": "末端兩橫與鄰近圖線相接近。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p007-c005",
+          "text": "類中",
+          "bbox": [
+            1464,
+            673,
+            1494,
+            737
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p007-c006",
+          "text": "黒見",
+          "bbox": [
+            1380,
+            676,
+            1416,
+            730
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p007-c007",
+          "text": "風中",
+          "bbox": [
+            1473,
+            757,
+            1500,
+            817
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "夙"
+              ],
+              "reason": "外框內的筆畫近裂口，內形未全清。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p007-c008",
+          "text": "赤白",
+          "bbox": [
+            1383,
+            761,
+            1414,
+            815
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p007-c009",
+          "text": "姙中",
+          "bbox": [
+            1472,
+            860,
+            1511,
+            921
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "妊"
+              ],
+              "reason": "右部細筆擠在一起，亻形不清。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p007-c010",
+          "text": "黒黄",
+          "bbox": [
+            1380,
+            864,
+            1412,
+            920
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p007-c011",
+          "text": "酒中",
+          "bbox": [
+            1482,
+            961,
+            1515,
+            1024
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p007-c012",
+          "text": "紫色",
+          "bbox": [
+            1379,
+            979,
+            1419,
+            1059
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p007-c013",
+          "text": "右見分之後氣中類中姙中酒中之場處ヘ",
+          "bbox": [
+            1323,
+            347,
+            1386,
+            1140
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "妊"
+              ],
+              "reason": "女旁清楚，右部連筆。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c014",
+          "text": "麥粒之大灸五灸宛スル也血補氣調也秘",
+          "bbox": [
+            1263,
+            346,
+            1327,
+            1133
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c015",
+          "text": "傳",
+          "bbox": [
+            1215,
+            345,
+            1264,
+            400
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c016",
+          "text": "五中風品々之妙茶",
+          "bbox": [
+            1160,
+            478,
+            1218,
+            836
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 7,
+              "length": 1,
+              "candidates": [
+                "荼"
+              ],
+              "reason": "字腹連寫，橫畫數未全清。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c017",
+          "text": "第一氣中風調茶",
+          "bbox": [
+            1107,
+            345,
+            1162,
+            650
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [
+                "荼"
+              ],
+              "reason": "字腹細橫與中筆相連。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c018",
+          "text": "〔略錄〕",
+          "bbox": [
+            1045,
+            420,
+            1106,
+            648
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "source segment",
+              "cause": "restricted",
+              "reason": "略錄範圍見館方原圖。",
+              "bbox": [
+                1045,
+                420,
+                1106,
+                648
+              ]
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c019",
+          "text": "桑白皮一両灵天蓋五分",
+          "bbox": [
+            1058,
+            652,
+            1119,
+            1119
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "霊"
+              ],
+              "reason": "起筆簡省，上部橫折與次橫靠近。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c020",
+          "text": "茱萸子九粒焼酒一合水四合",
+          "bbox": [
+            895,
+            434,
+            960,
+            1040
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c021",
+          "text": "右品々入二合煎結服時其中ヘ空無相ト三度",
+          "bbox": [
+            830,
+            351,
+            904,
+            1126
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 7,
+              "length": 1,
+              "candidates": [
+                "詰"
+              ],
+              "reason": "左旁起筆緊結，與右部吉形相隔很窄。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c022",
+          "text": "書入呑スル也",
+          "bbox": [
+            778,
+            350,
+            835,
+            563
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c023",
+          "text": "大凡如是用事五日至七日也此時言古調而平",
+          "bbox": [
+            729,
+            343,
+            790,
+            1124
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c024",
+          "text": "愈事奇妙也",
+          "bbox": [
+            678,
+            347,
+            733,
+            593
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "兪"
+              ],
+              "reason": "首字下部與上部末筆靠近，心形分筆不全清。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c025",
+          "text": "第二類中風調茶",
+          "bbox": [
+            621,
+            341,
+            675,
+            682
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [
+                "荼"
+              ],
+              "reason": "下部中筆連帶，細橫不易分清。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c026",
+          "text": "雞卵黄實五分ヒルモ二枚肉桂三分",
+          "bbox": [
+            567,
+            414,
+            628,
+            1060
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "黃"
+              ],
+              "reason": "中段壓縮，內橫接筆不易細分。"
+            },
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "枝"
+              ],
+              "reason": "小字右部收筆細，交叉形不夠清楚。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c027",
+          "text": "兎絲子二分□二厘桑根二分",
+          "bbox": [
+            510,
+            410,
+            576,
+            1092
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "鼻"
+              ],
+              "reason": "上部似有封口，下方分叉與鼻字底部的對應未能確認。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 5,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c028",
+          "text": "焼酒一合水四合",
+          "bbox": [
+            462,
+            422,
+            516,
+            855
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c029",
+          "text": "右品々合壹合煎詰其中ヘアハウンくくト三度",
+          "bbox": [
+            393,
+            342,
+            458,
+            1130
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 11,
+              "length": 4,
+              "candidates": [
+                "アハウンク"
+              ],
+              "reason": "框內連筆相距很近，ン形與下方折筆的界線不清。"
+            },
+            {
+              "offset": 15,
+              "length": 2,
+              "candidates": [
+                "くの字重文符",
+                "□□"
+              ],
+              "reason": "兩道折筆方向相近，難定是連續假名或重文寫法。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p007-c030",
+          "text": "大",
+          "bbox": [
+            1418,
+            405,
+            1467,
+            462
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "diagram",
+          "bbox": [
+            1377,
+            402,
+            1515,
+            1064
+          ]
+        },
+        {
+          "kind": "diagram-cap",
+          "bbox": [
+            1418,
+            405,
+            1478,
+            475
+          ]
+        },
+        {
+          "kind": "diagram-caption",
+          "bbox": [
+            1496,
+            473,
+            1549,
+            772
+          ]
+        },
+        {
+          "kind": "source-box",
+          "bbox": [
+            839,
+            881,
+            895,
+            1034
+          ]
+        },
+        {
+          "kind": "source-box",
+          "bbox": [
+            407,
+            863,
+            456,
+            1038
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00007_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p8",
+      "image_sha256": "a6468c33b3a71dd909e4934f17121ac7f5a5ec897d0e8e2f48d23135e1a29bd2",
+      "label": "館方影像 8",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p008-c001",
+          "text": "唱入呑スル也事大凡三度宛三日半相過後",
+          "bbox": [
+            1544,
+            357,
+            1625,
+            1158
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c002",
+          "text": "二三之骨ニ死血アリ□ト顯タル時天目ニ淨",
+          "bbox": [
+            1486,
+            365,
+            1559,
+            1158
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 11,
+              "length": 3,
+              "candidates": [
+                "顯ル"
+              ],
+              "reason": "顯下短筆近蟲蝕，疑為獨立的タ。"
+            },
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [],
+              "reason": "原像筆畫不足定字。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 9,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c003",
+          "text": "ヲ三口程入テ東向タル菊之葉ヲ一枚手ニ持",
+          "bbox": [
+            1427,
+            366,
+            1502,
+            1157
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 7,
+              "length": 3,
+              "candidates": [
+                "向クル"
+              ],
+              "reason": "向下首假名起筆相接，內折疑屬タ。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c004",
+          "text": "水ニ移シ慈眼視衆生福聚海無量ト一心",
+          "bbox": [
+            1375,
+            366,
+            1437,
+            1156
+          ],
+          "layer": "body",
+          "marks": [
+            {
+              "kind": "ku-ten",
+              "after": 4,
+              "form": "○",
+              "display": "○",
+              "position": "正文原位，影格原圖 x1375–1437，y366–1156",
+              "certainty": "confirmed",
+              "bbox": null
+            }
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c005",
+          "text": "二十一返唱入呑スル也其時死血狂出或ヿ或",
+          "bbox": [
+            1307,
+            367,
+            1380,
+            1160
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c006",
+          "text": "吐忽平愈",
+          "bbox": [
+            1263,
+            367,
+            1319,
+            591
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c007",
+          "text": "第三風中",
+          "bbox": [
+            1210,
+            365,
+            1260,
+            584
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c008",
+          "text": "丁香二分木通三分甘草二分茱萸子五粒",
+          "bbox": [
+            1146,
+            472,
+            1228,
+            1153
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 15,
+              "length": 2,
+              "candidates": [
+                "五十粒"
+              ],
+              "reason": "偏右短直筆近五及粒，橫筆未明。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c009",
+          "text": "燒酒二分水四合",
+          "bbox": [
+            1099,
+            456,
+            1160,
+            788
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c010",
+          "text": "右調合一合煎詰呑スル時和々風合〻〻ト二度",
+          "bbox": [
+            1035,
+            369,
+            1110,
+            1173
+          ],
+          "layer": "body",
+          "marks": [
+            {
+              "kind": "ku-ten",
+              "after": 11,
+              "form": "○",
+              "display": "○",
+              "position": "正文原位，影格原圖 x1035–1110，y369–1173",
+              "certainty": "confirmed",
+              "bbox": null
+            }
+          ],
+          "uncertainties": [
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "凡"
+              ],
+              "reason": "外框與內筆相接，內部細筆辨識度低。"
+            },
+            {
+              "offset": 15,
+              "length": 2,
+              "candidates": [
+                "くく"
+              ],
+              "reason": "合下曲筆成兩組，各自上下延伸，重文記號形未定。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c011",
+          "text": "唱入一日三度宛三日三ケ夜呑スル也赤白見",
+          "bbox": [
+            899,
+            365,
+            977,
+            1157
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 9,
+              "length": 3,
+              "candidates": [
+                "三夜"
+              ],
+              "reason": "夜右上的小筆可能與夜的起筆相連。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c012",
+          "text": "ニ",
+          "bbox": [
+            930,
+            500,
+            944,
+            528
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p008-c013",
+          "text": "所散失平愈",
+          "bbox": [
+            843,
+            372,
+            905,
+            612
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c014",
+          "text": "第四姙中",
+          "bbox": [
+            794,
+            372,
+            850,
+            576
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "嫣",
+                "娫"
+              ],
+              "reason": "右部短橫及斜筆相連，難辨是否有延展的末筆。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c015",
+          "text": "雀ノ糞三ツ尾長ウジノカラ三ツ□三厘",
+          "bbox": [
+            741,
+            479,
+            807,
+            1096
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 7,
+              "length": 2,
+              "candidates": [
+                "ウシ"
+              ],
+              "reason": "シ形旁見短墨痕，是否為濁點仍難定。"
+            },
+            {
+              "offset": 14,
+              "length": 1,
+              "candidates": [
+                "鼻",
+                "芥"
+              ],
+              "reason": "上部細筆相疊，下部撇捺可見。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 14,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c016",
+          "text": "燒酒少々桑根水三合",
+          "bbox": [
+            682,
+            481,
+            746,
+            938
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 2,
+              "candidates": [
+                "五夕"
+              ],
+              "reason": "小字起筆及下撇相接，第二小形的收筆不清。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c017",
+          "text": "右調合一合煎詰呑時□如是之字ヲ三度書",
+          "bbox": [
+            624,
+            367,
+            694,
+            1159
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "淼"
+              ],
+              "reason": "框內筆畫呈三水疊列，接筆與獨立筆界未明。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 9,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c018",
+          "text": "入呑一日二度宛一七日也時黑青之紋化去",
+          "bbox": [
+            565,
+            365,
+            635,
+            1155
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 11,
+              "length": 1,
+              "candidates": [
+                "背"
+              ],
+              "reason": "左側窄框與右部交筆可見，底端有牽絲。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c019",
+          "text": "ニ",
+          "bbox": [
+            607,
+            523,
+            624,
+            547
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p008-c020",
+          "text": "也然餘四中懸合難治トカク精分出盛ヘ",
+          "bbox": [
+            505,
+            365,
+            581,
+            1157
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 15,
+              "length": 1,
+              "candidates": [
+                "盡"
+              ],
+              "reason": "末字上部斜筆密合，下部框形較明。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c021",
+          "text": "正",
+          "bbox": [
+            547,
+            453,
+            570,
+            480
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "ニ"
+              ],
+              "reason": "除短橫外疑有直筆，右半與淡痕相近。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p008-c022",
+          "text": "テ",
+          "bbox": [
+            551,
+            710,
+            569,
+            738
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p008-c023",
+          "text": "キ者也雖為治其人誓文書姙行ヿ堅ク",
+          "bbox": [
+            451,
+            369,
+            524,
+            1171
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 8,
+              "length": 1,
+              "candidates": [
+                "□"
+              ],
+              "reason": "人下字上半橫、撇受蟲蝕，下部有疊橫。"
+            },
+            {
+              "offset": 11,
+              "length": 1,
+              "candidates": [
+                "嫣",
+                "娫"
+              ],
+              "reason": "女旁可見，右部斜筆互接。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p008-c024",
+          "text": "セ",
+          "bbox": [
+            484,
+            911,
+            507,
+            937
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p008-c025",
+          "text": "制也",
+          "bbox": [
+            406,
+            372,
+            464,
+            469
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "source-text-box",
+          "bbox": [
+            1383,
+            565,
+            1439,
+            1057
+          ]
+        },
+        {
+          "kind": "source-text-box",
+          "bbox": [
+            1059,
+            863,
+            1109,
+            1098
+          ]
+        },
+        {
+          "kind": "source-text-box",
+          "bbox": [
+            631,
+            764,
+            678,
+            827
+          ]
+        },
+        {
+          "kind": "binding-and-wormholes",
+          "bbox": [
+            992,
+            117,
+            1010,
+            1233
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00008_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p9",
+      "image_sha256": "c9e12cfdbb4a799b68e2041258bcf43557596673e510ac416326d26106648768",
+      "label": "館方影像 9",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p009-c001",
+          "text": "第五酒中",
+          "bbox": [
+            1547,
+            371,
+            1595,
+            586
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c002",
+          "text": "三年味噌黒焼二分松緑二ツ氷砂糖二□",
+          "bbox": [
+            1502,
+            392,
+            1564,
+            1129
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 15,
+              "length": 2,
+              "candidates": [
+                "二分",
+                "二匁"
+              ],
+              "reason": "「二」下末字的收筆與交筆難分。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 16,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c003",
+          "text": "竜眼肉二ツ白酒一合桑根水一合水四合",
+          "bbox": [
+            1441,
+            393,
+            1508,
+            1130
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 2,
+              "candidates": [
+                "三ツ"
+              ],
+              "reason": "「肉」下數字筆細，是否另有一短畫未明。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c004",
+          "text": "右品々合一合煎詰飲時薬中南無ト書入一日",
+          "bbox": [
+            1379,
+            374,
+            1441,
+            1158
+          ],
+          "layer": "body",
+          "marks": [
+            {
+              "kind": "ku-ten",
+              "after": 12,
+              "form": "○",
+              "display": "○",
+              "position": "正文原位，影格原圖 x1379–1441，y374–1158",
+              "certainty": "confirmed",
+              "bbox": null
+            }
+          ],
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "茶"
+              ],
+              "reason": "「時」下草頭及下部相連，內筆較淡。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c005",
+          "text": "二度宛七日間服也其時九椎紫色散失シテ",
+          "bbox": [
+            1325,
+            374,
+            1386,
+            1166
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "丸"
+              ],
+              "reason": "鉤內未見明確獨立點畫，暫取九。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c006",
+          "text": "平愈也然□起二年程過テハ難愈然長中ニモ軽",
+          "bbox": [
+            1265,
+            374,
+            1332,
+            1157
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 3,
+              "candidates": [
+                "然ハ起"
+              ],
+              "reason": "「然」與「起」間小字有橫折形，與欄中較清楚的ハ形有別。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 4,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c007",
+          "text": "有重有其時術道之心得ニテ以心傳心也七十以",
+          "bbox": [
+            1208,
+            375,
+            1275,
+            1158
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c008",
+          "text": "後ハ其侭打置ヘシ縦驗气雖有一旦之事也只",
+          "bbox": [
+            1151,
+            374,
+            1219,
+            1164
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "氣",
+                "気"
+              ],
+              "reason": "曲鉤附近有細筆，難分內筆與相鄰字的連帶。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c009",
+          "text": "若キ内皮肉有者随分□酒ナク前之五中之處",
+          "bbox": [
+            1098,
+            373,
+            1159,
+            1168
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 9,
+              "length": 2,
+              "candidates": [
+                "焼酒",
+                "嫌酒"
+              ],
+              "reason": "左旁細筆難分火形、女形，右部下端亦有連筆。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 9,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c010",
+          "text": "々ヘ灸スヘシ用心第一也",
+          "bbox": [
+            1046,
+            378,
+            1114,
+            778
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c011",
+          "text": "中風通方妙薬",
+          "bbox": [
+            908,
+            382,
+            973,
+            680
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "茶"
+              ],
+              "reason": "末字草頭及下部可見，中腹筆畫密集。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c012",
+          "text": "ヤク",
+          "bbox": [
+            944,
+            634,
+            963,
+            670
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": false
+        },
+        {
+          "id": "p009-c013",
+          "text": "中風起廿日至半年程ナラハ焼酒三合之内桑根",
+          "bbox": [
+            846,
+            379,
+            907,
+            1165
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c014",
+          "text": "ヲ刻テ一合入而一時有テ布ニテコシ其水ニテ一",
+          "bbox": [
+            787,
+            381,
+            852,
+            1150
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c015",
+          "text": "甘草五分一半夏二分萊菔子二十粒",
+          "bbox": [
+            742,
+            382,
+            806,
+            1064
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 7,
+              "length": 2,
+              "candidates": [
+                "三分"
+              ],
+              "reason": "量字是否另有一短橫未明。"
+            },
+            {
+              "offset": 9,
+              "length": 2,
+              "candidates": [
+                "菜菔",
+                "茶茨"
+              ],
+              "reason": "第一  字草頭下的撇捺連墨，第二字的左部及末筆較擠。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c016",
+          "text": "右細末呑時東向タル桃ノ枝取影ヲ移テ",
+          "bbox": [
+            684,
+            376,
+            751,
+            1052
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c017",
+          "text": "大空ニ六丈無碍ノ風吹ハ知モ知ラヌモ我身",
+          "bbox": [
+            622,
+            375,
+            687,
+            1133
+          ],
+          "layer": "body",
+          "marks": [
+            {
+              "kind": "ku-ten",
+              "after": 0,
+              "form": "○",
+              "display": "○",
+              "position": "正文原位，影格原圖 x622–687，y375–1133",
+              "certainty": "confirmed",
+              "bbox": null
+            }
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c018",
+          "text": "筋骨ト三度默唱シテ一七日之中毎朝一度宛",
+          "bbox": [
+            569,
+            374,
+            633,
+            1160
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "黙"
+              ],
+              "reason": "右部靠近左下點畫，字形界線較緊。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c019",
+          "text": "呑スル也若日々其時節ニ病人ヲ見支成ヲ",
+          "bbox": [
+            514,
+            374,
+            578,
+            1159
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 15,
+              "length": 1,
+              "candidates": [
+                "立"
+              ],
+              "reason": "「見」下此字的上部緊貼下部折筆，中央交畫仍有疑義。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c020",
+          "text": "スニハ右之調合シタル薬遣時ニ七點分一點一",
+          "bbox": [
+            455,
+            369,
+            522,
+            1155
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "茶"
+              ],
+              "reason": "紙裂穿過字頭，左上筆畫殘缺。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p009-c021",
+          "text": "首ツヽ唱入也先大抵中風ハ忽平愈ス是名術也",
+          "bbox": [
+            395,
+            366,
+            469,
+            1137
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 2,
+              "candidates": [
+                "ツ"
+              ],
+              "reason": "首下細筆與重文短筆靠近，末筆是否獨立仍有疑義。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "section-headings",
+          "bboxes": [
+            [
+              1547,
+              371,
+              1595,
+              586
+            ],
+            [
+              908,
+              382,
+              973,
+              680
+            ]
+          ]
+        },
+        {
+          "kind": "source-text-box",
+          "bbox": [
+            1385,
+            913,
+            1442,
+            1057
+          ]
+        },
+        {
+          "kind": "original-entry-circle",
+          "bbox": [
+            646,
+            377,
+            677,
+            410
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00009_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p10",
+      "image_sha256": "7608a45732f41d30d34c3ed8c84ced7d5e7ced9b5aba9cfcef068ed61aa0a110",
+      "label": "館方影像 10",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p010-c001",
+          "text": "俄口曲ニ悶絶而難堪ハ",
+          "bbox": [
+            1536,
+            360,
+            1602,
+            805
+          ],
+          "layer": "body",
+          "marks": [
+            {
+              "kind": "ku-ten",
+              "after": 0,
+              "form": "○",
+              "display": "○",
+              "position": "正文原位，影格原圖 x1536–1602，y360–805",
+              "certainty": "confirmed",
+              "bbox": null
+            }
+          ],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "餓"
+              ],
+              "reason": "左旁近單人旁，未見完整食旁。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c002",
+          "text": "〔略錄〕",
+          "bbox": [
+            1434,
+            362,
+            1534,
+            1158
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "source segment",
+              "cause": "restricted",
+              "reason": "略錄範圍見館方原圖。",
+              "bbox": [
+                1434,
+                362,
+                1534,
+                1158
+              ]
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c003",
+          "text": "宛張手中指之中ニ米粒程ノ灸ス只ハシ口傳是",
+          "bbox": [
+            1366,
+            366,
+            1433,
+            1159
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "穴"
+              ],
+              "reason": "上覆筆清楚，下部回折較難分辨。"
+            },
+            {
+              "offset": 14,
+              "length": 3,
+              "candidates": [
+                "只ハ"
+              ],
+              "reason": "口框上方的短斜筆可作草シ，與前字末筆的分界未定。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c004",
+          "text": "テツカイ仙人還死之法也",
+          "bbox": [
+            1314,
+            369,
+            1375,
+            846
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c005",
+          "text": "卒中風俄取ツメタルハ其方之足ノ大指之七毛",
+          "bbox": [
+            1250,
+            369,
+            1320,
+            1157
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "餓"
+              ],
+              "reason": "左旁見撇豎，與右側我形相接。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c006",
+          "text": "ノ所ヘ米程ノ灸スヘシ尤三火也頂上ヲ大百會ノ",
+          "bbox": [
+            1193,
+            369,
+            1257,
+            1157
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "九"
+              ],
+              "reason": "上部點筆與下方彎筆距離近。"
+            },
+            {
+              "offset": 19,
+              "length": 2,
+              "candidates": [
+                "會"
+              ],
+              "reason": "末斜筆連到下方淡痕，字界未定。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c007",
+          "text": "三火スル縦死タルトモ一度甦ル□妙也",
+          "bbox": [
+            1142,
+            372,
+            1206,
+            1018
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 14,
+              "length": 1,
+              "candidates": [],
+              "reason": "原像筆畫不足定字。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 14,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c008",
+          "text": "五中供ニ藥廻時或眩暈立クラミスル也其時ハ",
+          "bbox": [
+            1083,
+            373,
+            1148,
+            1157
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "迴"
+              ],
+              "reason": "外繞筆可見，起筆與內框相接處較淡。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c009",
+          "text": "熊膽少シ水ニテ用也",
+          "bbox": [
+            1034,
+            373,
+            1095,
+            760
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 2,
+              "candidates": [
+                "少々"
+              ],
+              "reason": "第二小字筆畫縮短，末筆上挑。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c010",
+          "text": "口ヨリ血出時人參少酒ニテ用也",
+          "bbox": [
+            899,
+            383,
+            962,
+            986
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c011",
+          "text": "五中供其品々之藥用テモ驗氣ナキ時五",
+          "bbox": [
+            837,
+            381,
+            901,
+            1159
+          ],
+          "layer": "body",
+          "marks": [
+            {
+              "kind": "ku-ten",
+              "after": 0,
+              "form": "○",
+              "display": "○",
+              "position": "正文原位，影格原圖 x837–901，y381–1159",
+              "certainty": "confirmed",
+              "bbox": null
+            }
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c012",
+          "text": "中風之藥ヲ替々三日ガ間用也其時ハ療治ノ者",
+          "bbox": [
+            785,
+            378,
+            847,
+            1158
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "カ"
+              ],
+              "reason": "旁側短痕較淡，濁點與紙面斑痕不易分開。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c013",
+          "text": "モ病者モ同發大願仙人之思ヲ成シ只大慈大",
+          "bbox": [
+            726,
+            376,
+            794,
+            1158
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c014",
+          "text": "悲ノ念ヲ住シ薫夜不寢者病スレハ縦大中成モ",
+          "bbox": [
+            672,
+            377,
+            743,
+            1159
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [
+                "竟",
+                "晝"
+              ],
+              "reason": "橫筆密集，字首與字底的細筆交疊。"
+            },
+            {
+              "offset": 4,
+              "length": 2,
+              "candidates": [
+                "任シ"
+              ],
+              "reason": "左旁清楚，右部中豎與短橫相疊。"
+            },
+            {
+              "offset": 18,
+              "length": 2,
+              "candidates": [
+                "成毛"
+              ],
+              "reason": "末字比成小，數道短橫接彎筆。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c015",
+          "text": "平愈スル事妙也或疑ヲ生或藥餌ヲ計者何",
+          "bbox": [
+            621,
+            378,
+            684,
+            1158
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c016",
+          "text": "ノ益有ン只如是追用餘モ無足モ無相傳ス相",
+          "bbox": [
+            568,
+            371,
+            630,
+            1158
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 2,
+              "candidates": [
+                "有シ"
+              ],
+              "reason": "有下兩小筆靠近右緣，末筆方向不夠清楚。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c017",
+          "text": "傳之今日ニテ用ユ傳之今日追用テモ思量分",
+          "bbox": [
+            509,
+            370,
+            578,
+            1158
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 2,
+              "candidates": [
+                "用エ"
+              ],
+              "reason": "用下小字下橫清楚，上段短折與橫畫界線較淡。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c018",
+          "text": "多キ人ニハ堅ク莫傳授譬ハ愚ナリモ正直成",
+          "bbox": [
+            446,
+            367,
+            513,
+            1159
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 14,
+              "length": 2,
+              "candidates": [
+                "リ毛"
+              ],
+              "reason": "リ後有數道短橫和彎筆，字身較小。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p010-c019",
+          "text": "人ヲ能々驗テ傳ヘシ秘スヘシ",
+          "bbox": [
+            386,
+            367,
+            451,
+            858
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "original-entry-circles",
+          "bboxes": [
+            [
+              1542,
+              359,
+              1576,
+              389
+            ],
+            [
+              853,
+              384,
+              887,
+              412
+            ]
+          ]
+        },
+        {
+          "kind": "upper-wormholes",
+          "bboxes": [
+            [
+              647,
+              173,
+              870,
+              318
+            ],
+            [
+              1173,
+              169,
+              1341,
+              316
+            ]
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00010_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p11",
+      "image_sha256": "82531570894e23bd07ce7e151250396904e2a74161346f1a9153275850036300",
+      "label": "館方影像 11",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p011-c001",
+          "text": "五中風通脉之辨",
+          "bbox": [
+            1535,
+            502,
+            1595,
+            843
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [
+                "辯"
+              ],
+              "reason": "末字中央細筆相疊，暫讀辨。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c002",
+          "text": "气中之脉ハ四道半手中持ヒク〱トシトリ",
+          "bbox": [
+            1467,
+            369,
+            1532,
+            1152
+          ],
+          "layer": "body",
+          "marks": [
+            {
+              "kind": "ku-ten",
+              "after": 0,
+              "form": "○",
+              "display": "○",
+              "position": "正文原位，影格原圖 x1467–1532，y369–1152",
+              "certainty": "confirmed",
+              "bbox": null
+            }
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c003",
+          "text": "扨一二三四ト打弱成也",
+          "bbox": [
+            1414,
+            369,
+            1475,
+            786
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "扱"
+              ],
+              "reason": "右旁內短筆與外側斜筆相接。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c004",
+          "text": "風中脉ハ腕之中筋ヒヨク〱トウコキ脉ハ風大",
+          "bbox": [
+            1360,
+            368,
+            1420,
+            1157
+          ],
+          "layer": "body",
+          "marks": [
+            {
+              "kind": "ku-ten",
+              "after": 0,
+              "form": "○",
+              "display": "○",
+              "position": "正文原位，影格原圖 x1360–1420，y368–1157",
+              "certainty": "confirmed",
+              "bbox": null
+            }
+          ],
+          "uncertainties": [
+            {
+              "offset": 13,
+              "length": 3,
+              "candidates": [
+                "ウゴキ"
+              ],
+              "reason": "コ旁細痕難與紙面小點區分。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c005",
+          "text": "ニ來ツヅ〱ト二度來也",
+          "bbox": [
+            1303,
+            368,
+            1366,
+            783
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 2,
+              "candidates": [
+                "ツシ",
+                "ツツ"
+              ],
+              "reason": "第二小字短筆與鄰近墨點靠近。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c006",
+          "text": "婬中之脉ハ沉細ニ來手五指共ニヅラ〱ト成",
+          "bbox": [
+            1246,
+            367,
+            1309,
+            1158
+          ],
+          "layer": "body",
+          "marks": [
+            {
+              "kind": "ku-ten",
+              "after": 0,
+              "form": "○",
+              "display": "○",
+              "position": "正文原位，影格原圖 x1246–1309，y367–1158",
+              "certainty": "confirmed",
+              "bbox": null
+            }
+          ],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "媱"
+              ],
+              "reason": "女旁可辨，右旁下部草寫收束。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c007",
+          "text": "テ数ハ一二三々トヨハ〱ト打也扨其ハキレテミ",
+          "bbox": [
+            1193,
+            368,
+            1256,
+            1154
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 14,
+              "length": 1,
+              "candidates": [
+                "扱"
+              ],
+              "reason": "提手旁清楚，右側折筆內部相接。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c008",
+          "text": "ユルナリ",
+          "bbox": [
+            1146,
+            369,
+            1196,
+            528
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "ヱ"
+              ],
+              "reason": "首字橫折附近細筆難分。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c009",
+          "text": "酒中之脉ハ弦來曲池之ヒク〱トシドリ一二",
+          "bbox": [
+            1087,
+            368,
+            1151,
+            1143
+          ],
+          "layer": "body",
+          "marks": [
+            {
+              "kind": "ku-ten",
+              "after": 0,
+              "form": "○",
+              "display": "○",
+              "position": "正文原位，影格原圖 x1087–1151，y368–1143",
+              "certainty": "confirmed",
+              "bbox": null
+            }
+          ],
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "強"
+              ],
+              "reason": "弓旁可辨，右下筆畫相黏。"
+            },
+            {
+              "offset": 14,
+              "length": 3,
+              "candidates": [
+                "シトリ"
+              ],
+              "reason": "ド旁墨點與主筆的關係未明。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c010",
+          "text": "ト打ト□トキレ一二三ト續ケ來也",
+          "bbox": [
+            1034,
+            367,
+            1096,
+            967
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [],
+              "reason": "原像筆畫不足定字。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 3,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c011",
+          "text": "右五中供ニ療治之中ハ二日ニ一返宛行水ス",
+          "bbox": [
+            875,
+            360,
+            937,
+            1136
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c012",
+          "text": "ル也",
+          "bbox": [
+            836,
+            363,
+            880,
+            428
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c013",
+          "text": "忍冬　菖蒲　桃葉",
+          "bbox": [
+            757,
+            434,
+            832,
+            963
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c014",
+          "text": "桃字疑　樺字乎　カバサクラ□",
+          "bbox": [
+            762,
+            219,
+            831,
+            300
+          ],
+          "layer": "note",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 3,
+              "candidates": [
+                "桃字乎"
+              ],
+              "reason": "第二窄欄首字木旁可見，右部細筆相疊。"
+            },
+            {
+              "offset": 8,
+              "length": 5,
+              "candidates": [
+                "カハサクラ"
+              ],
+              "reason": "ハ旁小點與鄰欄筆畫靠近。"
+            },
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [],
+              "reason": "原像筆畫不足定字。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 13,
+              "extent": 1,
+              "cause": "source-illegible",
+              "reason": "可定位的字形未決。"
+            }
+          ],
+          "in_reading": false
+        },
+        {
+          "id": "p011-c015",
+          "text": "右等分水三斗入一斗五舛ニ煎シ成大抵ア",
+          "bbox": [
+            711,
+            357,
+            776,
+            1150
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "升"
+              ],
+              "reason": "單位字右豎清楚，左下短筆與中部橫筆相交。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c016",
+          "text": "ツクメ二七日ケ間用也",
+          "bbox": [
+            659,
+            362,
+            714,
+            737
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c017",
+          "text": "對中之方",
+          "bbox": [
+            606,
+            498,
+            656,
+            741
+          ],
+          "layer": "title",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c018",
+          "text": "笑ハ對中　泣ハ對气　立腹ハ對婬",
+          "bbox": [
+            544,
+            350,
+            617,
+            1149
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 14,
+              "length": 1,
+              "candidates": [
+                "媱"
+              ],
+              "reason": "女旁右側下部筆畫密集。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c019",
+          "text": "中气兩中　喜頭ヲ振ハ對酒中亦婬中酒中",
+          "bbox": [
+            488,
+            352,
+            556,
+            1149
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "雨"
+              ],
+              "reason": "框內短筆有連寫，頂橫與外框相近。"
+            },
+            {
+              "offset": 14,
+              "length": 1,
+              "candidates": [
+                "媱"
+              ],
+              "reason": "亦下一字女旁可辨，右部較密。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c020",
+          "text": "气中同事ニ起ル時ハ食後食前ニ砂糖葛粉龍",
+          "bbox": [
+            438,
+            354,
+            494,
+            1149
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p011-c021",
+          "text": "眼肉二ツ入トロ〱成ル程旨ク煉一日ニ二度宛用",
+          "bbox": [
+            383,
+            357,
+            447,
+            1149
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 11,
+              "length": 2,
+              "candidates": [
+                "よく"
+              ],
+              "reason": "疑字下部見框與內橫，後一小字僅有斜折。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "section-heading",
+          "bbox": [
+            1535,
+            502,
+            1595,
+            843
+          ]
+        },
+        {
+          "kind": "original-entry-circles",
+          "bboxes": [
+            [
+              1487,
+              369,
+              1515,
+              397
+            ],
+            [
+              1371,
+              369,
+              1399,
+              397
+            ],
+            [
+              1266,
+              370,
+              1293,
+              398
+            ],
+            [
+              1103,
+              369,
+              1130,
+              397
+            ]
+          ]
+        },
+        {
+          "kind": "small-source-variant-note",
+          "bbox": [
+            762,
+            219,
+            831,
+            300
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00011_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p12",
+      "image_sha256": "a1c1d14591823598e362b7300098b7f01f95916e47aae452e25c05c3e5d00fc8",
+      "label": "館方影像 12",
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p012-c001",
+          "text": "但シ右之藥用間也",
+          "bbox": [
+            1535,
+            359,
+            1587,
+            717
+          ],
+          "layer": "body",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p012-c002",
+          "text": "右之書者駿州村良村喜左衛門沖津之在",
+          "bbox": [
+            1482,
+            359,
+            1540,
+            1152
+          ],
+          "layer": "paratext",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 3,
+              "candidates": [
+                "相良村"
+              ],
+              "reason": "「駿州」後首字右部在墨痕中較緊，兩形均留。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p012-c003",
+          "text": "三穗住職之僧ヨリ不思儀成緣ニテ某傳授",
+          "bbox": [
+            1414,
+            368,
+            1478,
+            1150
+          ],
+          "layer": "paratext",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "穂"
+              ],
+              "reason": "禾旁清楚，右部中段連筆，細筆分合難定。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p012-c004",
+          "text": "ヲ請也時于宝暦丙子中春",
+          "bbox": [
+            1368,
+            367,
+            1418,
+            896
+          ],
+          "layer": "paratext",
+          "marks": [],
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "干"
+              ],
+              "reason": "「時」下小字的豎筆末端微帶鉤，兩橫間距窄，收筆略含混。"
+            }
+          ],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p012-c005",
+          "text": "文政二己卯神無月",
+          "bbox": [
+            1202,
+            445,
+            1275,
+            808
+          ],
+          "layer": "paratext",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        },
+        {
+          "id": "p012-c006",
+          "text": "攝州難波而写之　寺田天翁",
+          "bbox": [
+            1139,
+            501,
+            1211,
+            1034
+          ],
+          "layer": "paratext",
+          "marks": [],
+          "uncertainties": [],
+          "gaps": [],
+          "in_reading": true
+        }
+      ],
+      "layout_observations": [
+        {
+          "kind": "transmission-note",
+          "bbox": [
+            1368,
+            359,
+            1540,
+            1152
+          ]
+        },
+        {
+          "kind": "dated-copyist-note",
+          "bbox": [
+            1139,
+            445,
+            1275,
+            1034
+          ]
+        },
+        {
+          "kind": "blank-folded-left-leaf",
+          "bbox": [
+            338,
+            112,
+            992,
+            1219
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00012_0.ptif/full/2000,/0/default.jpg"
+      }
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p13",
+      "image_sha256": "1b5c6bc5bd9635de7e833a106851e029b9045b075730123bd6e722fb10f54da8",
+      "label": "館方影像 13",
+      "state": "reviewed-blank",
+      "columns": [],
+      "layout_observations": [
+        {
+          "kind": "blank-back-cover",
+          "bbox": [
+            631,
+            122,
+            1361,
+            1220
+          ]
+        },
+        {
+          "kind": "modern-color-reference",
+          "bbox": [
+            1871,
+            224,
+            1970,
+            1097
+          ]
+        }
+      ],
+      "coordinate_system": {
+        "origin": "top-left",
+        "units": "pixels",
+        "box_format": "xyxy",
+        "image_width": 2000,
+        "image_height": 1333,
+        "iiif_canvas_width": 5616,
+        "iiif_canvas_height": 3744,
+        "reference_image_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002533%2FRB00002533_00013_0.ptif/full/2000,/0/default.jpg"
+      }
+    }
+  ],
+  "revision_log": [
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p1",
+      "decisions": {
+        "p001-c001": {
+          "status": "retained",
+          "reason": "米色題簽上可見八個連續墨字，沿同一欄自上而下排列。治、法左側各有水旁筆痕，極的左側有木旁，末字可見人旁及右部下方的鉤筆。",
+          "image_location": "影格原圖 x691–829，y153–845"
+        },
+        "p001-c002": {
+          "status": "non-text",
+          "reason": "僅露邊緣部分館籤，已在影格證據留位置；攤開後同一籤另讀。",
+          "image_location": "影格原圖 x1336–1381，y995–1131"
+        }
+      },
+      "added_source_columns": {}
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p2",
+      "decisions": {
+        "p002-c001": {
+          "status": "retained",
+          "reason": "中央折脊上的窄紙簽有一列連續直書墨字，字序可與左側大題簽逐字核對。",
+          "image_location": "影格原圖 x912–942，y161–491"
+        },
+        "p002-c002": {
+          "status": "retained",
+          "reason": "窄簽下端先見獨立橫筆，下方字可見外框及內部豎筆。兩字與上方書名之間有長段留白。",
+          "image_location": "影格原圖 x914–940，y758–813"
+        },
+        "p002-c003": {
+          "status": "unresolved",
+          "reason": "背脊下方另貼方形分格標籤。格內可見淡痕，中央又有折痕穿過，現圖無法確認完整字形或固定字數，此處以一缺字符號定位。",
+          "image_location": "影格原圖 x875–963，y988–1126"
+        },
+        "p002-c004": {
+          "status": "retained",
+          "reason": "左側寬紙簽上八個大字自上而下排列。「極」的左側可見木旁，「秘」的左側可見禾旁，末字可見人旁。",
+          "image_location": "影格原圖 x229–375，y140–837"
+        }
+      },
+      "added_source_columns": {}
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p3",
+      "decisions": {
+        "p003-c001": {
+          "status": "retained",
+          "reason": "中央墨書由上而下成一欄。「五」下接「中風治法極秘傳」，「完」與上文同一直軸，中間留有較大空距。",
+          "image_location": "影格原圖 x907–1008，y312–1064"
+        },
+        "p003-c002": {
+          "status": "retained",
+          "reason": "按右上三格館籤順序，底格兩個阿拉伯數碼可辨。",
+          "image_location": "影格原圖 x1127–1175，y204–280"
+        }
+      },
+      "added_source_columns": {}
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p4",
+      "decisions": {
+        "p004-c001": {
+          "status": "unresolved",
+          "reason": "左葉首欄「妙」下有草頭和卷筆；並核下幅正文題的同形。",
+          "image_location": "影格原圖 x880–944，y370–1140"
+        },
+        "p004-c002": {
+          "status": "non-text",
+          "reason": "三仙之後貼近欄身的點形有限，無第二完整字，留作筆形痕跡。",
+          "image_location": "影格原圖 x912–931，y479–501"
+        },
+        "p004-c003": {
+          "status": "retained",
+          "reason": "「中風」下兩字各有蟲形部件。「隣用」後仍有完整的「仙人」二字。末段「物」與「體」之間有獨立橫畫。",
+          "image_location": "影格原圖 x822–886，y364–1149"
+        },
+        "p004-c004": {
+          "status": "unresolved",
+          "reason": "「調」下的字有上部框形和下部心形，下一字為收窄的斜鉤。「嫡」下有小重文記號，「孔」緊接在欄末。",
+          "image_location": "影格原圖 x766–834，y365–1153"
+        },
+        "p004-c005": {
+          "status": "unresolved",
+          "reason": "欄首「明」接右欄末字「孔」。「后」下有口形。「俊」與「坊」間有一個筆畫密集的獨立字位。",
+          "image_location": "影格原圖 x720–780，y364–1148"
+        },
+        "p004-c006": {
+          "status": "unresolved",
+          "reason": "「授」下的字右側有疊折筆。「來」下兩字位依次為左帶糸形的字和小重文記號，欄尾可見「公之軍」。",
+          "image_location": "影格原圖 x662–714，y360–1150"
+        },
+        "p004-c007": {
+          "status": "retained",
+          "reason": "「同名」下可逐字見「帶刀子」。「修理」下第一個「夫」上有「太」的點筆，近欄末另有「至大夫」。",
+          "image_location": "影格原圖 x611–666，y365–1145"
+        },
+        "p004-c008": {
+          "status": "retained",
+          "reason": "「信」下小字可見數道直斜筆。「那」後有獨立小折筆，末段「中風」後另見「深歎常」。",
+          "image_location": "影格原圖 x548–613，y355–1144"
+        },
+        "p004-c009": {
+          "status": "unresolved",
+          "reason": "第一個「不」下的字底部可見心形，上部筆畫較近「台」形。「大夫」後可分辨「是」「憐」兩個字位。",
+          "image_location": "影格原圖 x496–553，y355–1147"
+        },
+        "p004-c010": {
+          "status": "non-text",
+          "reason": "「怠」右側有短斜點，與正欄字身有間隔，形近欄側點記，未能確認原句讀。",
+          "image_location": "影格原圖 x537–550，y538–555"
+        },
+        "p004-c011": {
+          "status": "retained",
+          "reason": "「念」下可見左亻右主形的一字，下一字為「而」。「不」下末字右側可見斜出的斗形筆。",
+          "image_location": "影格原圖 x441–502，y355–1133"
+        },
+        "p004-c012": {
+          "status": "retained",
+          "reason": "紙裂碰到「賤」字左側，裂痕右方仍可分辨「賤夫」。「氏」下有一完整字位，接「傳今」。",
+          "image_location": "影格原圖 x382–447，y353–1139"
+        },
+        "p004-c013": {
+          "status": "retained",
+          "reason": "中縫左側偏下有細朱框，框內六個字位直排，末兩字為「寄贈」。",
+          "image_location": "影格原圖 x935–992，y868–1074"
+        },
+        "p004-c014": {
+          "status": "retained",
+          "reason": "正文右上方方形朱印內為分欄篆文，右起見「京都」，與正文首欄間有空隙。",
+          "image_location": "影格原圖 x753–959，y149–355"
+        },
+        "p004-c015": {
+          "status": "retained",
+          "reason": "左上橢圓印中央可見六位登錄號，下方另列年號與日期，上部與兩側為印形線紋。",
+          "image_location": "影格原圖 x411–635，y159–317"
+        }
+      },
+      "added_source_columns": {}
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p5",
+      "decisions": {
+        "p005-c001": {
+          "status": "retained",
+          "reason": "右葉極右深墨欄連書至「停止」，末字下方的淡痕與欄內筆畫深淺有別。",
+          "image_location": "影格原圖 x1540–1601，y351–801"
+        },
+        "p005-c002": {
+          "status": "unresolved",
+          "reason": "紀年獨欄低起。「壬辰」較小，仍沿紀年欄中線向下接「夏吉旦」。",
+          "image_location": "影格原圖 x1480–1541，y419–803"
+        },
+        "p005-c003": {
+          "status": "retained",
+          "reason": "「信」自紀年左下另起成欄，「記」收在同一欄下端。",
+          "image_location": "影格原圖 x1435–1492，y696–969"
+        },
+        "p005-c004": {
+          "status": "retained",
+          "reason": "落款左側另有一條較晚起筆的深墨欄，字距連續至「藥」。",
+          "image_location": "影格原圖 x1370–1440，y474–929"
+        },
+        "p005-c005": {
+          "status": "unresolved",
+          "reason": "由欄頂「大」讀至欄底女旁字。「類中」後的字帶風字外框，可與欄上兩個「凡」比較。",
+          "image_location": "影格原圖 x1308–1383，y352–1150"
+        },
+        "p005-c006": {
+          "status": "retained",
+          "reason": "左鄰短欄自欄頂「中」起，承前欄底末字，至「也」止。",
+          "image_location": "影格原圖 x1264–1317，y351–565"
+        },
+        "p005-c007": {
+          "status": "retained",
+          "reason": "欄中「常」下字右部有主形，可與同欄底端右部較簡的「仕」比對。",
+          "image_location": "影格原圖 x1202–1268，y350–1145"
+        },
+        "p005-c008": {
+          "status": "unresolved",
+          "reason": "「人」下有縮小的重文形；「氣」下繁筆字的下部仍有密集短筆。",
+          "image_location": "影格原圖 x1150–1213，y350–1147"
+        },
+        "p005-c009": {
+          "status": "unresolved",
+          "reason": "「大」下字左側見提手形；「黑」下四個片假名沿正文中線連排。",
+          "image_location": "影格原圖 x1094–1158，y352–1136"
+        },
+        "p005-c010": {
+          "status": "retained",
+          "reason": "折縫右側最左短欄只有三個連續深墨字，末字下緣有續筆狀墨痕。",
+          "image_location": "影格原圖 x1040–1102，y351–507"
+        },
+        "p005-c011": {
+          "status": "unresolved",
+          "reason": "左葉最右欄由「第二」起。「類」下重文號與「セス」都在欄中線上；欄底細短筆偏在「遣」右下，另列。",
+          "image_location": "影格原圖 x880–940，y347–1123"
+        },
+        "p005-c012": {
+          "status": "unresolved",
+          "reason": "「遣」的右下方有兩道短橫，尺度小於正欄字，依返點位置另列。",
+          "image_location": "影格原圖 x910–932，y1115–1136"
+        },
+        "p005-c013": {
+          "status": "unresolved",
+          "reason": "欄首「我」下有重文小形；「三」後一字上下連書，再接「黑」，可與隔一欄「背」後的骨形比對。",
+          "image_location": "影格原圖 x822–887，y350–1077"
+        },
+        "p005-c014": {
+          "status": "unresolved",
+          "reason": "「寒」「暑」「邪」沿同一字軸排列；「不構」之下先見女旁字，接「酒者以」。",
+          "image_location": "影格原圖 x773–835，y350–1139"
+        },
+        "p005-c015": {
+          "status": "unresolved",
+          "reason": "「背」下字的上框內筆偏側，下接月形；欄尾「白」字與左鄰欄頂「者」接讀。",
+          "image_location": "影格原圖 x717–776，y354–1134"
+        },
+        "p005-c016": {
+          "status": "retained",
+          "reason": "短欄首字居左鄰欄頂，兩個「者」分列在「赤」上下，末字為「也」。",
+          "image_location": "影格原圖 x660–722，y350–598"
+        },
+        "p005-c017": {
+          "status": "unresolved",
+          "reason": "「度」下可見重文號；「色」與「達」之間有三個較小字形，仍在正文欄中。",
+          "image_location": "影格原圖 x603–671，y347–1136"
+        },
+        "p005-c018": {
+          "status": "unresolved",
+          "reason": "欄首字右部橫畫多於「士」形；「年」下直接接「相」，欄底可見「背之」。",
+          "image_location": "影格原圖 x545–608，y348–1139"
+        },
+        "p005-c019": {
+          "status": "retained",
+          "reason": "短欄從頂端分寫「七」「八」，「間」下兩個實墨色名字後接「見也」。",
+          "image_location": "影格原圖 x498–557，y351–722"
+        },
+        "p005-c020": {
+          "status": "unresolved",
+          "reason": "「不時酒」下的字左側見女形，右側有粗深曲痕鄰接；第二個「大酒」組合中的「酒」下可見三點水及尼形。",
+          "image_location": "影格原圖 x441–500，y346–1144"
+        },
+        "p005-c021": {
+          "status": "retained",
+          "reason": "左葉極左欄的「年」下見重文小形，紙裂橫向靠近這一段；欄底實墨止於「背」。",
+          "image_location": "影格原圖 x385–443，y347–1141"
+        }
+      },
+      "added_source_columns": {}
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p6",
+      "decisions": {
+        "p006-c001": {
+          "status": "unresolved",
+          "reason": "右葉最外側短欄從「之」起，末「也」下方可見淡影，深色正文到此收束。",
+          "image_location": "影格原圖 x1520–1581，y344–686"
+        },
+        "p006-c002": {
+          "status": "retained",
+          "reason": "第二欄由「右」連續下行至底部的「之」。「品」後為小形重文記號，「得」附近的淡弧與正文深墨可分。",
+          "image_location": "影格原圖 x1462–1528，y350–1131"
+        },
+        "p006-c003": {
+          "status": "unresolved",
+          "reason": "遮框右緣外仍露出四字所在的窄帶。首字只剩右側筆畫，下三字可依可見筆勢辨出。",
+          "image_location": "影格原圖 x1432–1468，y352–536"
+        },
+        "p006-c004": {
+          "status": "restricted",
+          "reason": "右葉中段由連續白色矩形覆蓋，框內沒有可直接核對的筆畫。",
+          "image_location": "影格原圖 x1296–1432，y352–1165"
+        },
+        "p006-c005": {
+          "status": "retained",
+          "reason": "白框左緣外直欄自「塗」下行，至「也」以下仍可見同一直欄的「祕傳」深墨。",
+          "image_location": "影格原圖 x1264–1296，y352–734"
+        },
+        "p006-c006": {
+          "status": "retained",
+          "reason": "「界」下有獨立的「迄」，兩個「四」分處「百」上下，「長」與「中」之間有重文記號。",
+          "image_location": "影格原圖 x1187–1252，y354–1152"
+        },
+        "p006-c007": {
+          "status": "retained",
+          "reason": "「身」下兩個較窄的假名置於正文軸上。下段兩處「物化」均有各自完整墨跡，欄末可見「也」。",
+          "image_location": "影格原圖 x1127–1192，y351–1173"
+        },
+        "p006-c008": {
+          "status": "unresolved",
+          "reason": "欄首兩個曲鉤字各占一格。「死」下有兩個連續的小折筆，再下兩形與正文同軸。「有」右近有點跡，句讀未定。",
+          "image_location": "影格原圖 x1076–1137，y355–1160"
+        },
+        "p006-c009": {
+          "status": "unresolved",
+          "reason": "這是右葉近中縫末欄。「居」與「然」的右下各有小字偏離主軸，末段大字可見「三仙午自分」。",
+          "image_location": "影格原圖 x1018–1080，y352–1150"
+        },
+        "p006-c010": {
+          "status": "retained",
+          "reason": "「居」右下有比正文細小的合寫筆形，右偏於欄軸。",
+          "image_location": "影格原圖 x1051–1076，y703–726"
+        },
+        "p006-c011": {
+          "status": "retained",
+          "reason": "小筆形位於「然」右下、「三」右上，與「居」旁所見形近。",
+          "image_location": "影格原圖 x1059–1082，y930–953"
+        },
+        "p006-c012": {
+          "status": "unresolved",
+          "reason": "左葉最靠中縫一欄頂端為「別」，下接兩個窄形假名。「儀」以下仍有同欄的「ヨリ此妙術」。",
+          "image_location": "影格原圖 x896–963，y349–1143"
+        },
+        "p006-c013": {
+          "status": "retained",
+          "reason": "欄首折筆假名與「得」同軸。「日」與「一」間可見帶行筆的「迄」，「也」下尚有欄末「空」。",
+          "image_location": "影格原圖 x837–902，y351–1140"
+        },
+        "p006-c014": {
+          "status": "retained",
+          "reason": "上段「水」「土」各占一格，「一」「物」「其」後各可見小折筆。欄尾「圓」有閉合外框。",
+          "image_location": "影格原圖 x780–843，y347–1136"
+        },
+        "p006-c015": {
+          "status": "retained",
+          "reason": "兩個「何」各有完整墨跡，中隔「風限」。「地」與「殘」之間的小假名位於正文軸上。「何」左上另有點跡，句讀未定。",
+          "image_location": "影格原圖 x724–790，y351–1136"
+        },
+        "p006-c016": {
+          "status": "retained",
+          "reason": "「止」後的小折筆占正文列位。「量」和「趣」右下各有較小側筆，正文最後的大字是「趣」。",
+          "image_location": "影格原圖 x677–736，y349–1105"
+        },
+        "p006-c017": {
+          "status": "unresolved",
+          "reason": "「量」右下有下行短筆，字心偏於正文欄軸右側。",
+          "image_location": "影格原圖 x704–722，y842–866"
+        },
+        "p006-c018": {
+          "status": "unresolved",
+          "reason": "「趣」右下有獨立的小鉤與斜筆，位置偏於欄末右側。",
+          "image_location": "影格原圖 x711–730，y1088–1116"
+        },
+        "p006-c019": {
+          "status": "unresolved",
+          "reason": "此短欄的深色墨字從頂端曲鉤字到「先」，其下的淡字影與零星點跡未接成正文欄。另有一點位於「病」左上，句讀未定。",
+          "image_location": "影格原圖 x624–680，y348–670"
+        },
+        "p006-c020": {
+          "status": "unresolved",
+          "reason": "「相」上方是與同欄正文對齊的深墨圈。兩處「分」各有自己的墨跡，三個「仙」依欄內位置收錄，兩個小訓在正文軸外。",
+          "image_location": "影格原圖 x551–625，y348–1139"
+        },
+        "p006-c021": {
+          "status": "retained",
+          "reason": "第二個「仙」後可見小型合寫筆形，偏在該段主軸側邊。",
+          "image_location": "影格原圖 x554–610，y832–858"
+        },
+        "p006-c022": {
+          "status": "retained",
+          "reason": "末一「仙」下、唱字上方偏側處有相似的小形筆跡。",
+          "image_location": "影格原圖 x554–613，y1008–1035"
+        },
+        "p006-c023": {
+          "status": "unresolved",
+          "reason": "此短欄起筆低於相鄰欄的行首墨圈。「目」下有窄筆假名，「閉」下仍有末一「テ」。",
+          "image_location": "影格原圖 x511–561，y385–746"
+        },
+        "p006-c024": {
+          "status": "unresolved",
+          "reason": "「身」「心」後各見小「ハ」，「其」下有獨立斜筆。「體」一帶與裂痕相交，其下「ニ出入」仍連續下行，欄末有兩個「空」。",
+          "image_location": "影格原圖 x456–518，y343–1135"
+        },
+        "p006-c025": {
+          "status": "unresolved",
+          "reason": "左葉最外欄從「七度唱」下行，「唱」後有兩個窄形假名。裂痕經「手」附近，「取」以下仍見同欄深墨至「三度」。",
+          "image_location": "影格原圖 x397–455，y344–1136"
+        }
+      },
+      "added_source_columns": {}
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p7",
+      "decisions": {
+        "p007-c001": {
+          "status": "retained",
+          "reason": "右葉外緣深墨從唱字下貫至也，前下有ノ形斜筆，品下有重文符。",
+          "image_location": "影格原圖 x1552–1611，y342–781"
+        },
+        "p007-c002": {
+          "status": "retained",
+          "reason": "外欄左側另起六字，末字具外框，與圖旁細字的字級不同。",
+          "image_location": "影格原圖 x1495–1548，y472–771"
+        },
+        "p007-c003": {
+          "status": "retained",
+          "reason": "右側小欄是獨立圖字，和居中大字及短橫分離。",
+          "image_location": "影格原圖 x1459–1488，y460–521"
+        },
+        "p007-c004": {
+          "status": "unresolved",
+          "reason": "黒下接一列細小假名，末二橫緊鄰圖的橫線。",
+          "image_location": "影格原圖 x1386–1425，y461–566"
+        },
+        "p007-c005": {
+          "status": "retained",
+          "reason": "第二組連圓右旁有類中兩字，文字起於折線外側。",
+          "image_location": "影格原圖 x1464–1494，y673–737"
+        },
+        "p007-c006": {
+          "status": "retained",
+          "reason": "同組左側黑字下方的小字可見目形及下伸兩筆。",
+          "image_location": "影格原圖 x1380–1416，y676–730"
+        },
+        "p007-c007": {
+          "status": "unresolved",
+          "reason": "第三組右旁細字貼近紙裂，上字可見外輪廓，下有中字直筆。",
+          "image_location": "影格原圖 x1473–1500，y757–817"
+        },
+        "p007-c008": {
+          "status": "retained",
+          "reason": "第三組左旁有兩字，上字見赤的下分筆，下字有封口。",
+          "image_location": "影格原圖 x1383–1414，y761–815"
+        },
+        "p007-c009": {
+          "status": "unresolved",
+          "reason": "第四組右側有女旁字及中字，與其左的折線分開。",
+          "image_location": "影格原圖 x1472–1511，y860–921"
+        },
+        "p007-c010": {
+          "status": "retained",
+          "reason": "第四組左側小字上部墨色較密，下字底部有分筆。",
+          "image_location": "影格原圖 x1380–1412，y864–920"
+        },
+        "p007-c011": {
+          "status": "retained",
+          "reason": "最下組右側細字首字有水旁，次字豎畫貫中。",
+          "image_location": "影格原圖 x1482–1515，y961–1024"
+        },
+        "p007-c012": {
+          "status": "retained",
+          "reason": "最下組左側兩字，紫下有糸形，色下有向右長鉤。",
+          "image_location": "影格原圖 x1379–1419，y979–1059"
+        },
+        "p007-c013": {
+          "status": "unresolved",
+          "reason": "圖左第一長欄自右字起，處字下有一筆獨立斜形ヘ。",
+          "image_location": "影格原圖 x1323–1386，y347–1140"
+        },
+        "p007-c014": {
+          "status": "retained",
+          "reason": "次欄兩個灸形分置於五字上下。宛後兩小字與也同欄，底端見秘。",
+          "image_location": "影格原圖 x1263–1327，y346–1133"
+        },
+        "p007-c015": {
+          "status": "retained",
+          "reason": "秘字相鄰的左欄頂端獨見傳，欄下空開。",
+          "image_location": "影格原圖 x1215–1264，y345–400"
+        },
+        "p007-c016": {
+          "status": "unresolved",
+          "reason": "傳欄左側另起低頭題行，品下是重文符，末字有艹頭及下方分筆。",
+          "image_location": "影格原圖 x1160–1218，y478–836"
+        },
+        "p007-c017": {
+          "status": "unresolved",
+          "reason": "右葉近縫第二欄頂端起第，末字與相鄰題行末字的艹頭及下部相似。",
+          "image_location": "影格原圖 x1107–1162，y345–650"
+        },
+        "p007-c018": {
+          "status": "restricted",
+          "reason": "右葉近縫欄上段有邊界筆直的白色遮框。",
+          "image_location": "影格原圖 x1045–1106，y420–648"
+        },
+        "p007-c019": {
+          "status": "unresolved",
+          "reason": "遮框下方有同軸兩段墨字，各段末尾以小字記數量。第二段首字下部呈火形。",
+          "image_location": "影格原圖 x1058–1119，y652–1119"
+        },
+        "p007-c020": {
+          "status": "retained",
+          "reason": "左葉貼縫一欄有三段墨字，九粒、一合、四合均為較小字。",
+          "image_location": "影格原圖 x895–960，y434–1040"
+        },
+        "p007-c021": {
+          "status": "unresolved",
+          "reason": "煎後可見兩點下筆。空無相三字共在長框內，ト與三度在框下。",
+          "image_location": "影格原圖 x830–904，y351–1126"
+        },
+        "p007-c022": {
+          "status": "retained",
+          "reason": "左鄰短欄從頂端起書，呑下的スル較窄，也字收欄。",
+          "image_location": "影格原圖 x778–835，y350–563"
+        },
+        "p007-c023": {
+          "status": "retained",
+          "reason": "由大凡直寫至平，言與古各佔一字位。至與七之間的偏左小點另記。",
+          "image_location": "影格原圖 x729–790，y343–1124"
+        },
+        "p007-c024": {
+          "status": "unresolved",
+          "reason": "短欄首字上部呈俞形，下部有聚攏短筆，末字也有長收筆。",
+          "image_location": "影格原圖 x678–733，y347–593"
+        },
+        "p007-c025": {
+          "status": "unresolved",
+          "reason": "第字下方有兩橫，末字艹頭及下部與右葉題頭的末字相近。",
+          "image_location": "影格原圖 x621–675，y341–682"
+        },
+        "p007-c026": {
+          "status": "unresolved",
+          "reason": "第二方題左第一藥欄分三段。中段前三字筆畫簡短，其中第二字有ル形折筆。",
+          "image_location": "影格原圖 x567–628，y414–1060"
+        },
+        "p007-c027": {
+          "status": "unresolved",
+          "reason": "左鄰藥欄同樣分三段。中段首字上部有密集轉折，下部有多筆分叉，構件未能分定，後接二厘。",
+          "image_location": "影格原圖 x510–576，y410–1092"
+        },
+        "p007-c028": {
+          "status": "retained",
+          "reason": "再左欄上段為四字，下段水字有紙裂穿過，四合小字仍在同側可見。",
+          "image_location": "影格原圖 x462–516，y422–855"
+        },
+        "p007-c029": {
+          "status": "unresolved",
+          "reason": "最左欄深墨由右字起。紙裂穿過詰字附近，ヘ後有長框，框內末部可見兩道相似的折筆及ト形，框下為三度。",
+          "image_location": "影格原圖 x393–458，y342–1130"
+        }
+      },
+      "added_source_columns": {
+        "p007-c030": {
+          "reason": "圖首大字清楚，獨立於右側氣中圖字；圖旁短橫另存圖框。",
+          "image_location": "影格原圖 x1418–1467，y405–462"
+        }
+      }
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p8",
+      "decisions": {
+        "p008-c001": {
+          "status": "retained",
+          "reason": "右起首欄「事」下見大字的撇捺，下一字外筆折鉤作「凡」。",
+          "image_location": "影格原圖 x1544–1625，y357–1158"
+        },
+        "p008-c002": {
+          "status": "unresolved",
+          "reason": "「之」下字上部有骨形折筆，「アリ」到「ト」之間有蟲蝕。「顯」下短筆位於「ル」上方。",
+          "image_location": "影格原圖 x1486–1559，y365–1158"
+        },
+        "p008-c003": {
+          "status": "unresolved",
+          "reason": "欄末「持」上在小字ニ之前見手字末鉤。「向」後假名和下方ル分筆。",
+          "image_location": "影格原圖 x1427–1502，y366–1157"
+        },
+        "p008-c004": {
+          "status": "retained",
+          "reason": "移下見小シ，接獨立空心圈。細框由慈起、到量止，框外ト下有一橫，心在其下。",
+          "image_location": "影格原圖 x1375–1437，y366–1156"
+        },
+        "p008-c005": {
+          "status": "retained",
+          "reason": "欄首十一之後是返的長捺，唱下緊接入。欄末兩個或之間見獨立折鉤。",
+          "image_location": "影格原圖 x1307–1380，y367–1160"
+        },
+        "p008-c006": {
+          "status": "retained",
+          "reason": "本短欄四字連續，愈下的細筆在字的心部範圍內。",
+          "image_location": "影格原圖 x1263–1319，y367–591"
+        },
+        "p008-c007": {
+          "status": "retained",
+          "reason": "題頭自欄頂另起，四字下方留白，風的外框及中部墨筆可見。",
+          "image_location": "影格原圖 x1210–1260，y365–584"
+        },
+        "p008-c008": {
+          "status": "unresolved",
+          "reason": "四味沿同一欄下降，分量以小字接於藥名下。末項五與粒間偏右有短直筆，未見獨立成字。",
+          "image_location": "影格原圖 x1146–1228，y472–1153"
+        },
+        "p008-c009": {
+          "status": "retained",
+          "reason": "酒下小字可見二橫及分的分筆，水下四合另隔一段空隙。分下黑點另記。",
+          "image_location": "影格原圖 x1099–1160，y456–788"
+        },
+        "p008-c010": {
+          "status": "unresolved",
+          "reason": "兩個合之間見單橫。時下空心圈後有直框，合下兩組曲筆在框內，ト及二度在框外。",
+          "image_location": "影格原圖 x1035–1110，y369–1173"
+        },
+        "p008-c011": {
+          "status": "unresolved",
+          "reason": "中央書口左方首欄由唱接上葉，首個日旁的小字另記。夜字右上前有較小的ケ形筆。",
+          "image_location": "影格原圖 x899–977，y365–1157"
+        },
+        "p008-c012": {
+          "status": "retained",
+          "reason": "首個日的右下方、三字前見偏離主欄軸線的小假名。",
+          "image_location": "影格原圖 x930–944，y500–528"
+        },
+        "p008-c013": {
+          "status": "retained",
+          "reason": "見字後換到相鄰短欄，自所起至愈止。愈右下另見孤立小點。",
+          "image_location": "影格原圖 x843–905，y372–612"
+        },
+        "p008-c014": {
+          "status": "unresolved",
+          "reason": "另欄題頭第四清楚。第三字左側有女旁，右側較淡且連筆。",
+          "image_location": "影格原圖 x794–850，y372–576"
+        },
+        "p008-c015": {
+          "status": "unresolved",
+          "reason": "三項沿同一欄排列，各量字偏小。末項字的下部有展開筆畫，上部不足以決定全字。",
+          "image_location": "影格原圖 x741–807，y479–1096"
+        },
+        "p008-c016": {
+          "status": "unresolved",
+          "reason": "酒下兩小形連續，首形筆勢近少，次形較簡。桑根、水及三合沿同欄續下。",
+          "image_location": "影格原圖 x682–746，y481–938"
+        },
+        "p008-c017": {
+          "status": "unresolved",
+          "reason": "時下方框內可見上部水形及下部左右並列的水形，應整體定位為一個框內字樣。框後續如是。",
+          "image_location": "影格原圖 x624–694，y367–1159"
+        },
+        "p008-c018": {
+          "status": "unresolved",
+          "reason": "日與二之間右側小字另記。也後一字可見左側窄框與右部橫鉤，下接黑。",
+          "image_location": "影格原圖 x565–635，y365–1155"
+        },
+        "p008-c019": {
+          "status": "retained",
+          "reason": "日下、二上靠右有小形雙筆，與本欄大字分開。",
+          "image_location": "影格原圖 x607–624，y523–547"
+        },
+        "p008-c020": {
+          "status": "unresolved",
+          "reason": "也然接上欄末，然與餘右側的小形分出。難治下的片假名、精分及欄尾ヘ均在原墨主軸。",
+          "image_location": "影格原圖 x505–581，y365–1157"
+        },
+        "p008-c021": {
+          "status": "unresolved",
+          "reason": "然與餘交界右側有小形，見短橫及直筆。",
+          "image_location": "影格原圖 x547–570，y453–480"
+        },
+        "p008-c022": {
+          "status": "retained",
+          "reason": "合字右下、難字上方有縮小的片假名筆跡。",
+          "image_location": "影格原圖 x551–569，y710–738"
+        },
+        "p008-c023": {
+          "status": "unresolved",
+          "reason": "欄首キ接上欄末赫然可見的ヘ形。人下字遭蟲蝕，仍可見下方言形。行與堅之間有獨立折鉤。",
+          "image_location": "影格原圖 x451–524，y369–1171"
+        },
+        "p008-c024": {
+          "status": "retained",
+          "reason": "書字右下有小セ形，大小與欄內正文不同。",
+          "image_location": "影格原圖 x484–507，y911–937"
+        },
+        "p008-c025": {
+          "status": "retained",
+          "reason": "左葉最外側另起二字短欄，也的下方無同欄續字。",
+          "image_location": "影格原圖 x406–464，y372–469"
+        }
+      },
+      "added_source_columns": {}
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p9",
+      "decisions": {
+        "p009-c001": {
+          "status": "retained",
+          "reason": "右葉最右為四字短欄，「中」以下留白。",
+          "image_location": "影格原圖 x1547–1595，y371–586"
+        },
+        "p009-c002": {
+          "status": "unresolved",
+          "reason": "三組品名在同欄分段書寫。「緑」下小字末筆呈ツ形，「糖」下末字筆畫擠合。",
+          "image_location": "影格原圖 x1502–1564，y392–1129"
+        },
+        "p009-c003": {
+          "status": "unresolved",
+          "reason": "「肉」下為兩枚小字。「酒」及第一個「水」下的「合」前均只見一橫，欄底另列「水四合」。",
+          "image_location": "影格原圖 x1441–1508，y393–1130"
+        },
+        "p009-c004": {
+          "status": "unresolved",
+          "reason": "「中」下有獨立圓圈，接框內「南無」；框下依次可見「ト書入」，欄底一橫與下方日形分立。",
+          "image_location": "影格原圖 x1379–1441，y374–1158"
+        },
+        "p009-c005": {
+          "status": "unresolved",
+          "reason": "「時」下字可見撇與彎鉤；「失」以下右側細寫「シテ」。",
+          "image_location": "影格原圖 x1325–1386，y374–1166"
+        },
+        "p009-c006": {
+          "status": "unresolved",
+          "reason": "首個「然」下右偏有一枚小墨字，起字另在下方。「過」後與「中」後的假名均小寫。",
+          "image_location": "影格原圖 x1265–1332，y374–1157"
+        },
+        "p009-c007": {
+          "status": "retained",
+          "reason": "欄首「有重有」三字各有主筆，「得」下見細寫「ニテ」，欄末「七十以」直續。",
+          "image_location": "影格原圖 x1208–1275，y375–1158"
+        },
+        "p009-c008": {
+          "status": "unresolved",
+          "reason": "「置」上一字左部短豎帶鉤，右側呈丁形。「驗」下一字見曲鉤，下面未見清楚米形。",
+          "image_location": "影格原圖 x1151–1219，y374–1164"
+        },
+        "p009-c009": {
+          "status": "unresolved",
+          "reason": "「若」下右偏小寫キ，接「内皮肉」。「分」與「酒」間有一枚獨立墨字，左右部件纏連。",
+          "image_location": "影格原圖 x1098–1159，y373–1168"
+        },
+        "p009-c010": {
+          "status": "retained",
+          "reason": "本欄從上一欄「處」後接疊字號；「灸」下至「用」上可依次見三枚小假名。",
+          "image_location": "影格原圖 x1046–1114，y378–778"
+        },
+        "p009-c011": {
+          "status": "unresolved",
+          "reason": "左葉最右短欄以較大字書寫，末字右側另有兩枚細小假名。",
+          "image_location": "影格原圖 x908–973，y382–680"
+        },
+        "p009-c012": {
+          "status": "retained",
+          "reason": "兩枚小字偏在題頭末字右側，與題頭主字並列。",
+          "image_location": "影格原圖 x944–963，y634–670"
+        },
+        "p009-c013": {
+          "status": "retained",
+          "reason": "「起」下見廿形，「程」後有三枚假名。「内」下與「桑」上有偏右細點，未能確定為正文ニ。",
+          "image_location": "影格原圖 x846–907，y379–1165"
+        },
+        "p009-c014": {
+          "status": "retained",
+          "reason": "欄首小ヲ接前欄「桑根」；「水」下見小寫ニテ，其後欄底有獨立一橫。",
+          "image_location": "影格原圖 x787–852，y381–1150"
+        },
+        "p009-c015": {
+          "status": "unresolved",
+          "reason": "「甘草」、「半夏」及欄下三字品名分段落墨，「夏」下分字前的小量字較淡，欄尾可辨「子二十粒」。",
+          "image_location": "影格原圖 x742–806，y382–1064"
+        },
+        "p009-c016": {
+          "status": "retained",
+          "reason": "「向」下小寫タル，「桃」下另有斜筆ノ，「影」與「移」間見小ヲ。",
+          "image_location": "影格原圖 x684–751，y376–1052"
+        },
+        "p009-c017": {
+          "status": "retained",
+          "reason": "欄首圓圈與下方「大」分開，兩個「知」間及第二個「知」下的假名沿主欄落墨。",
+          "image_location": "影格原圖 x622–687，y375–1133"
+        },
+        "p009-c018": {
+          "status": "unresolved",
+          "reason": "「骨」下有側偏的小ト，「三度」以下見默、唱及小寫シテ；「中」以下墨跡直續至欄末。",
+          "image_location": "影格原圖 x569–633，y374–1160"
+        },
+        "p009-c019": {
+          "status": "unresolved",
+          "reason": "「日」下有疊字號，「人」與「見」之間有小ヲ，末枚假名可見左向短畫及斜收筆。",
+          "image_location": "影格原圖 x514–578，y374–1159"
+        },
+        "p009-c020": {
+          "status": "unresolved",
+          "reason": "「ス」後見兩短橫及ハ形；「ル」下字與紙裂相接，墨跡仍可見。下半欄兩個點字右側均帶占形。",
+          "image_location": "影格原圖 x455–522，y369–1155"
+        },
+        "p009-c021": {
+          "status": "unresolved",
+          "reason": "「首」下見細小假名筆，「唱」下入形與也形緊接。「大抵」下有離散微點，下一主字為「中」。",
+          "image_location": "影格原圖 x395–469，y366–1137"
+        }
+      },
+      "added_source_columns": {}
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p10",
+      "decisions": {
+        "p010-c001": {
+          "status": "unresolved",
+          "reason": "右葉最外欄頂有完整墨圈，圈下依序見俄、口和曲，堪下有分開的兩筆。",
+          "image_location": "影格原圖 x1536–1602，y360–805"
+        },
+        "p010-c002": {
+          "status": "restricted",
+          "reason": "灰色矩形遮框位於右葉最外欄與宛張欄之間。",
+          "image_location": "影格原圖 x1434–1534，y362–1158"
+        },
+        "p010-c003": {
+          "status": "unresolved",
+          "reason": "遮框左側正墨成一欄，米下有粒，程下有斜撇。下段口框上方另見短斜筆組。",
+          "image_location": "影格原圖 x1366–1433，y366–1159"
+        },
+        "p010-c004": {
+          "status": "retained",
+          "reason": "欄首四個片假名縱列，仙人下接帶走之的還，法下的也收欄。",
+          "image_location": "影格原圖 x1314–1375，y369–846"
+        },
+        "p010-c005": {
+          "status": "unresolved",
+          "reason": "欄首卒的中豎下出，取下可分ツ、メ，足下有小斜撇，七毛在欄底。",
+          "image_location": "影格原圖 x1250–1320，y369–1157"
+        },
+        "p010-c006": {
+          "status": "unresolved",
+          "reason": "欄頂斜撇另占一位，灸後小字連寫。會下仍有一筆縱斜墨痕。",
+          "image_location": "影格原圖 x1193–1257，y369–1157"
+        },
+        "p010-c007": {
+          "status": "unresolved",
+          "reason": "欄頂三橫清楚，度下字有更與生的構形。甦後可見ル及一個折筆，折筆下接妙。",
+          "image_location": "影格原圖 x1142–1206，y372–1018"
+        },
+        "p010-c008": {
+          "status": "unresolved",
+          "reason": "供後有兩道短橫；廻的外筆從字左帶至字底，暈下立字較大，其後為小假名。",
+          "image_location": "影格原圖 x1083–1148，y373–1157"
+        },
+        "p010-c009": {
+          "status": "unresolved",
+          "reason": "熊膽佔欄首兩格，膽下兩個較小字接水，欄下用也墨線清楚。",
+          "image_location": "影格原圖 x1034–1095，y373–760"
+        },
+        "p010-c010": {
+          "status": "retained",
+          "reason": "左葉靠中縫欄頂可見口框，框下兩小字接血。參下是少和帶水旁的酒。",
+          "image_location": "影格原圖 x899–962，y383–986"
+        },
+        "p010-c011": {
+          "status": "retained",
+          "reason": "欄頭墨圈獨立，品後有疊字符。驗後字呈氣形，末字五在欄底。",
+          "image_location": "影格原圖 x837–901，y381–1159"
+        },
+        "p010-c012": {
+          "status": "unresolved",
+          "reason": "替下是小疊字符，日與間之間有一格小字，治後小斜撇位於者上。",
+          "image_location": "影格原圖 x785–847，y378–1158"
+        },
+        "p010-c013": {
+          "status": "retained",
+          "reason": "欄頭小モ下接病，第二個モ緊接者，思下先見小假名再見成，末三字為大慈大。",
+          "image_location": "影格原圖 x726–794，y376–1158"
+        },
+        "p010-c014": {
+          "status": "unresolved",
+          "reason": "念下有小假名，住右下細筆接下一字。夜後見不及覆蓋形的寢，成下另有小字。",
+          "image_location": "影格原圖 x672–743，y377–1159"
+        },
+        "p010-c015": {
+          "status": "retained",
+          "reason": "欄首平後的字底呈心形。生上下各有或，計、者、何縱列收欄。",
+          "image_location": "影格原圖 x621–684，y378–1158"
+        },
+        "p010-c016": {
+          "status": "unresolved",
+          "reason": "益前上方見短斜筆，有後附小字。追用以下兩個無分列，相傳下有小ス與末字相。",
+          "image_location": "影格原圖 x568–630，y371–1158"
+        },
+        "p010-c017": {
+          "status": "unresolved",
+          "reason": "本欄兩組傳之今日之間有ニテ用與一小折筆。第二組下接追用，欄底見思量分。",
+          "image_location": "影格原圖 x509–578，y370–1158"
+        },
+        "p010-c018": {
+          "status": "unresolved",
+          "reason": "欄首多下見小キ，堅下見小ク。愚下的小字列延續到正以前，成收欄。",
+          "image_location": "影格原圖 x446–513，y367–1159"
+        },
+        "p010-c019": {
+          "status": "retained",
+          "reason": "能下兩道短墨筆聚在一小格。傳下兩小字在橫向紙傷上方，秘及末三假名在紙傷下方。",
+          "image_location": "影格原圖 x386–451，y367–858"
+        }
+      },
+      "added_source_columns": {}
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p11",
+      "decisions": {
+        "p011-c001": {
+          "status": "unresolved",
+          "reason": "右葉最右題頭自版面中段起筆，脉的右旁收筆與同葉正文脉字相近。",
+          "image_location": "影格原圖 x1535–1595，y502–843"
+        },
+        "p011-c002": {
+          "status": "retained",
+          "reason": "欄首圈與下方气字分開，半下即接手字，兩字之間未見獨立ニ。",
+          "image_location": "影格原圖 x1467–1532，y369–1152"
+        },
+        "p011-c003": {
+          "status": "unresolved",
+          "reason": "欄首可見提手旁，右旁有斜折。四下小ト後一字有左側竪筆，與下欄「打也」字形相近。",
+          "image_location": "影格原圖 x1414–1475，y369–786"
+        },
+        "p011-c004": {
+          "status": "unresolved",
+          "reason": "腕至筋位在同欄，筋後三個小字接縱向反覆符。コ右側未見可確定的兩筆濁點。",
+          "image_location": "影格原圖 x1360–1420，y368–1157"
+        },
+        "p011-c005": {
+          "status": "unresolved",
+          "reason": "欄首是分開的兩橫，首個來字下見兩個小字及反覆符，欄末也字收筆完整。",
+          "image_location": "影格原圖 x1303–1366，y368–783"
+        },
+        "p011-c006": {
+          "status": "unresolved",
+          "reason": "圈下字左側見女旁，右側上部有短斜筆。來以下同欄續寫手五指，末字為成。",
+          "image_location": "影格原圖 x1246–1309，y367–1158"
+        },
+        "p011-c007": {
+          "status": "unresolved",
+          "reason": "三字下另有縮小的疊字記號，ヨハ下是縱向反覆符。欄末ミ由短橫構成，接左鄰短欄。",
+          "image_location": "影格原圖 x1193–1256，y368–1154"
+        },
+        "p011-c008": {
+          "status": "unresolved",
+          "reason": "短欄首字見橫折及較長底橫，末字下方留白。",
+          "image_location": "影格原圖 x1146–1196，y369–528"
+        },
+        "p011-c009": {
+          "status": "unresolved",
+          "reason": "酒中欄首有圈。疑字左側呈弓形，右側下部向內收。欄底僅見兩組數字，末組是二。",
+          "image_location": "影格原圖 x1087–1151，y368–1143"
+        },
+        "p011-c010": {
+          "status": "unresolved",
+          "reason": "欄頂ト承右欄一二。打後兩個ト之間有一團小墨，缺乏可辨輪廓。續字左側見糸旁。",
+          "image_location": "影格原圖 x1034–1096，y367–967"
+        },
+        "p011-c011": {
+          "status": "retained",
+          "reason": "本欄靠左葉中縫，右字起於正文高度，水下留有小ス，左鄰短欄承接。",
+          "image_location": "影格原圖 x875–937，y360–1136"
+        },
+        "p011-c012": {
+          "status": "retained",
+          "reason": "左鄰兩字短欄的ル在也上，以下留白。",
+          "image_location": "影格原圖 x836–880，y363–428"
+        },
+        "p011-c013": {
+          "status": "retained",
+          "reason": "三組雙字呈同一欄的上、中、下排列，組間有明顯空段。",
+          "image_location": "影格原圖 x757–832，y434–963"
+        },
+        "p011-c014": {
+          "status": "unresolved",
+          "reason": "左葉上端正文外有三窄欄真墨，由右向左讀。最左欄末端有彎筆，字形未成可定讀法。",
+          "image_location": "影格原圖 x762–831，y219–300"
+        },
+        "p011-c015": {
+          "status": "unresolved",
+          "reason": "五後單位字的左右筆畫分開，右豎下伸。欄底大抵下有小字ア。",
+          "image_location": "影格原圖 x711–776，y357–1150"
+        },
+        "p011-c016": {
+          "status": "retained",
+          "reason": "欄首三小字承右欄底ア，日與間間另見小ケ，末也下留白。",
+          "image_location": "影格原圖 x659–714，y362–737"
+        },
+        "p011-c017": {
+          "status": "retained",
+          "reason": "四字自欄中段另起，方字以下留白，左鄰下一欄另從正文高度起筆。",
+          "image_location": "影格原圖 x606–656，y498–741"
+        },
+        "p011-c018": {
+          "status": "unresolved",
+          "reason": "笑、泣、立腹三段同欄，段間可見空白。末字見女旁，右部與右葉圈下疑字相近。笑右下細點的墨性未定，另列旁記。",
+          "image_location": "影格原圖 x544–617，y350–1149"
+        },
+        "p011-c019": {
+          "status": "unresolved",
+          "reason": "欄首中承右欄末字。气下第三字可見外框與內部分筆，喜頭從空段以下起筆。",
+          "image_location": "影格原圖 x488–556，y352–1149"
+        },
+        "p011-c020": {
+          "status": "retained",
+          "reason": "同事下見兩短橫，起與時之間有小ル。欄末龍字緊接左鄰欄首眼肉。",
+          "image_location": "影格原圖 x438–494，y354–1149"
+        },
+        "p011-c021": {
+          "status": "unresolved",
+          "reason": "欄首眼肉下見兩橫及小ツ。ロ後有縱向反覆符，程下疑字下部呈日形，上方有短筆。",
+          "image_location": "影格原圖 x383–447，y357–1149"
+        }
+      },
+      "added_source_columns": {}
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p12",
+      "decisions": {
+        "p012-c001": {
+          "status": "retained",
+          "reason": "最右欄「但」下的短筆與斜挑合讀「シ」，上下與主欄銜接。「用」下可見門框及框內日形。",
+          "image_location": "影格原圖 x1535–1587，y359–717"
+        },
+        "p012-c002": {
+          "status": "unresolved",
+          "reason": "「州」下木旁字、「良」、再一木旁字各占一字位。「門」下「沖」「津」均見水旁，欄末為「在」。",
+          "image_location": "影格原圖 x1482–1540，y359–1152"
+        },
+        "p012-c003": {
+          "status": "unresolved",
+          "reason": "欄首第二字左側為禾旁。「ヨリ」與「ニテ」各沿欄內下讀。「某」下部可見木形的中豎與左右分筆。",
+          "image_location": "影格原圖 x1414–1478，y368–1150"
+        },
+        "p012-c004": {
+          "status": "unresolved",
+          "reason": "欄首小字可見兩橫及下斜筆，接讀「授ヲ請也」。「暦」下可見日形，「中春」收欄。",
+          "image_location": "影格原圖 x1368–1418，y367–896"
+        },
+        "p012-c005": {
+          "status": "retained",
+          "reason": "「政」下兩橫獨占一字位，後接「己卯」。「神」「無」「月」三字在同一欄內逐字下排。",
+          "image_location": "影格原圖 x1202–1275，y445–808"
+        },
+        "p012-c006": {
+          "status": "retained",
+          "reason": "「攝」左見提手旁。「之」末筆向右拖長，下方隔一段空白續署「寺田天翁」，末字下部可見羽形。",
+          "image_location": "影格原圖 x1139–1211，y501–1034"
+        }
+      },
+      "added_source_columns": {}
+    },
+    {
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00002533/canvas/p13",
+      "decisions": {},
+      "added_source_columns": {}
+    }
+  ]
+}

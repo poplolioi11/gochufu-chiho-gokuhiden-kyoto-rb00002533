@@ -1,0 +1,53 @@
+{
+  "abstract": "Gochūfū chihō gokuhiden [Japanese Manuscript on Stroke and Its Treatment] is held by the Fujikawa Collection of Kyoto University Library (RB00002533). This Edo-period manuscript uses short sections and diagrams to describe historical concepts of stroke and related symptoms in Japan. It supports research on the history of medicine, disease terminology and manuscript illustration. This AI-assisted edition covers all 13 source images with 188 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "cff-version": "1.2.0",
+  "doi": "10.5281/zenodo.24812398",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "日本醫學",
+    "Japanese Medicine",
+    "醫學寫本",
+    "Medical Manuscripts",
+    "中風",
+    "Stroke",
+    "疾病分類史",
+    "History of Disease Classification",
+    "醫學插圖",
+    "Medical Illustration",
+    "五中風治法極秘傳",
+    "Gochūfū chihō gokuhiden",
+    "RB00002533"
+  ],
+  "message": "請引用版本識別碼並附原圖位置。 Cite the version DOI and source canvas.",
+  "references": [
+    {
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24774086",
+      "title": "《五中風治法極秘傳》OCR 與 Claude 影像初錄（館藏第 3–12 幅）",
+      "type": "data",
+      "version": "0.2.0"
+    }
+  ],
+  "title": "五中風治法極秘傳(京都大學 RB00002533,1819 年寫本)轉錄 / Gochūfū chihō gokuhiden [Japanese Manuscript on Stroke and Its Treatment]: Transcription",
+  "type": "dataset",
+  "url": "https://doi.org/10.5281/zenodo.24812398",
+  "version": "0.3.0"
+}
